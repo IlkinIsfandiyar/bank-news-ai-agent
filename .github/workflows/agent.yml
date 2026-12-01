@@ -2,10 +2,7 @@ name: Banking News AI Agent
 
 on:
   schedule:
-    - cron: "0 10 * * *"
-    - cron: "10 10 * * *"
-    - cron: "20 10 * * *"
-    - cron: "30 10 * * *"
+    - cron: "52-55 10 * * *"
   workflow_dispatch: {}
 
 permissions:

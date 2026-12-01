@@ -11,6 +11,7 @@ import schedule
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
+from abb_products import ABB_PRODUCTS, format_products_for_prompt
 
 load_dotenv()
 
@@ -25,6 +26,8 @@ AI_PROVIDER = os.getenv("AI_PROVIDER", "gemini").strip().lower()
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
+VALID_PRODUCT_NAMES = {p["name"] for p in ABB_PRODUCTS}
+
 gemini_client = None
 if GEMINI_API_KEY:
     gemini_client = genai.Client(
@@ -36,14 +39,45 @@ if not gemini_client and not GROQ_API_KEY:
     print("[XƏTA] .env faylında nə GEMINI_API_KEY, nə də GROQ_API_KEY tapıldı.")
     sys.exit(1)
 
+# Böyüdülmüş RSS mənbələri: Dünya + Azərbaycan (İdman, Oyun, Texnologiya, İnkişaf/Biznes)
 RSS_FEEDS = [
+    # Dünya — İdman
     "https://feeds.bbci.co.uk/sport/rss.xml",
-    "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "https://www.espn.com/espn/rss/news",
+    # Dünya — Oyun (Gaming)
+    "https://feeds.feedburner.com/ign/news",
+    "https://www.pcgamer.com/rss/",
+    # Dünya — Texnologiya və İnkişaf
     "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "https://techcrunch.com/feed/",
+    "https://www.theverge.com/rss/index.xml",
+    # Azərbaycan — İdman, Texnologiya, İqtisadiyyat və İnkişaf
+    "https://oxu.az/rss",
+    "https://apa.az/az/rss",
+    "https://report.az/rss/",
+    "https://az.trend.az/feeds/index.rss",
+    "https://qafqazinfo.az/rss",
+]
+
+# İstənilməyən mövzular üçün açar sözlər (başlıqda olduqda xəbəri kənara qoyur)
+BLOCKED_KEYWORDS = [
+    "din", "dini", "məscid", "kilsə", "namaz", "hicab", "islam", "xristian", "ruhani",
+    "siyasət", "siyasi", "seçki", "parlament", "deputat", "partiya", "müxalifət", "diplomatiya",
+    "müharibə", "hərbi", "ordu", "raket", "atəşkəs", "sülh müqaviləsi", "cəbhə",
+    "polis", "cinayət", "məhkəmə", "həbs", "qəza", "ölüm", "hadisə", "kriminal",
+    "war", "military", "election", "parliament", "religion", "church", "mosque", "crime", "court"
 ]
 
 SEEN_FILE = "seen_news.json"
 RECOMMENDATIONS_FILE = "recommendations.json"
+
+
+def is_blocked_topic(title: str) -> bool:
+    t = title.lower()
+    for kw in BLOCKED_KEYWORDS:
+        if re.search(rf"\b{re.escape(kw)}\b", t):
+            return True
+    return False
 
 
 def send_telegram_message(text: str) -> bool:
@@ -87,11 +121,11 @@ def format_telegram_alert(rec: dict) -> str:
     """Tövsiyə obyektini oxunaqlı Telegram mesajına çevirir."""
     link_part = f"\n🔗 Link: {rec['url']}" if rec.get("url") else ""
     return (
-        f"📊 YENİ BANK TÖVSİYƏSİ ({rec['importance_score']}/10)\n\n"
+        f"📊 YENİ ABB TÖVSİYƏSİ ({rec['importance_score']}/10)\n\n"
         f"📰 Xəbər: {rec['event']}{link_part}\n\n"
         f"💡 Səbəb: {rec['reason']}\n\n"
         f"🎯 Seqment: {rec['target_segment']}\n"
-        f"🏦 Bank məhsulu: {rec['bank_product']}\n\n"
+        f"🏦 ABB məhsulu: {rec['bank_product']}\n\n"
         f"📲 Push mətni:\n\"{rec['push_message']}\""
     )
 
@@ -128,8 +162,8 @@ def save_recommendations(new_items: list[dict]) -> None:
         json.dump(existing, f, ensure_ascii=False, indent=2)
 
 
-def fetch_news(urls: list[str], limit_per_feed: int = 2) -> list[dict]:
-    """Hər RSS mənbəyindən başlıq və link qaytarır."""
+def fetch_news(urls: list[str], limit_per_feed: int = 3) -> list[dict]:
+    """Hər RSS mənbəyindən başlıq və link qaytarır, arzuolunmaz mövzuları filtr edir."""
     items = []
     seen_titles = set()
     for url in urls:
@@ -138,9 +172,12 @@ def fetch_news(urls: list[str], limit_per_feed: int = 2) -> list[dict]:
             for entry in feed.entries[:limit_per_feed]:
                 title = entry.get("title", "").strip()
                 link = entry.get("link", "").strip()
-                if title and title not in seen_titles:
-                    seen_titles.add(title)
-                    items.append({"title": title, "url": link})
+                if not title or title in seen_titles:
+                    continue
+                if is_blocked_topic(title):
+                    continue
+                seen_titles.add(title)
+                items.append({"title": title, "url": link})
         except Exception as e:
             print(f"[RSS xətası] {url} -> {e}")
     return items
@@ -148,21 +185,42 @@ def fetch_news(urls: list[str], limit_per_feed: int = 2) -> list[dict]:
 
 def build_batch_prompt(events: list[dict]) -> str:
     numbered_events = "\n".join(f"{i + 1}. {ev['title']}" for i, ev in enumerate(events))
+    products_block = format_products_for_prompt(ABB_PRODUCTS)
     return f"""
-Sən bank və trend analitikası üzrə AI agentsən.
-Aşağıdakı xəbər siyahısının HƏR BİRİNİ ayrı-ayrılıqda analiz et və nəticəni YALNIZ JSON array kimi qaytar.
+Sən ABB (Azərbaycan Beynəlxalq Bankı) üçün xəbər analitiki və seqment üzrə push bildirişi hazırlayan AI agentsən.
+Aşağıdakı xəbər siyahısının (həm Azərbaycan, həm də dünya xəbərləri var) HƏR BİRİNİ analiz et və nəticəni YALNIZ JSON array kimi qaytar.
+
+MÖVZU QAYDALARI:
+- Əsas hədəf mövzular: idman, oyun (gaming / esports / konsollar / oyun studiyaları), texnologiya, süni intellekt, rəqəmsal xidmətlər, inkişaf/təhsil/karyera və istehlak/biznes yenilikləri.
+- Din, siyasət, seçki, parlament/diplomatiya, müharibə/hərbi xəbərlər və kriminal/hadisə xəbərlərini analiz etsən belə, `importance_score` dəyərini MUTLƏQ 1 ilə 3 arasında ver.
+
+ABB MƏHSUL KATALOQU (YALNIZ BU SİYAHIDAN SEÇ):
+{products_block}
 
 Hər element üçün bu açarlar olsun:
 - index: xəbərin sıra nömrəsi (1-dən başlayan tam ədəd)
-- importance_score: 1-dən 10-a qədər tam ədəd (müştəri davranışı, xərcləmə və maliyyə marağı baxımından vaciblik)
+- importance_score: 1-dən 10-a qədər tam ədəd
 - reason: vaciblik balının qısa səbəbi (Azərbaycan dilində)
-- target_segment: ən uyğun müştəri seqmenti (Azərbaycan dilində)
-- bank_product: uyğun bank məhsulu (Azərbaycan dilində)
-- push_message: müştəriyə göndərilə biləcək 1 cümləlik push bildiriş mətni (Azərbaycan dilində)
+- target_segment: xəbərə ən uyğun ABB müştəri seqmenti (Azərbaycan dilində)
+- bank_product: YALNIZ yuxarıdakı ABB MƏHSUL KATALOQU siyahısından seçilmiş dəqiq məhsul adı (`name`)
+- push_message: seçilmiş ABB məhsuluna və xəbərə uyğun 1 cümləlik push bildiriş mətni (Azərbaycan dilində)
 
 Xəbərlər:
 {numbered_events}
 """
+
+
+def normalize_product_name(raw_product: str) -> str:
+    cleaned = (raw_product or "").strip()
+    if cleaned in VALID_PRODUCT_NAMES:
+        return cleaned
+    lower_map = {name.lower(): name for name in VALID_PRODUCT_NAMES}
+    if cleaned.lower() in lower_map:
+        return lower_map[cleaned.lower()]
+    for name in VALID_PRODUCT_NAMES:
+        if cleaned.lower() in name.lower() or name.lower() in cleaned.lower():
+            return name
+    return next(iter(VALID_PRODUCT_NAMES))
 
 
 def parse_json_array(raw_text: str) -> list[dict]:
@@ -301,16 +359,16 @@ def analyze_events_batch(events: list[dict]) -> list[dict]:
     raise RuntimeError("Heç bir AI provayder aktiv deyil.")
 
 
-def run_agent(min_score: int = 7, max_events_per_run: int = 6):
+def run_agent(min_score: int = 7, max_events_per_run: int = 10):
     print("\n" + "#" * 50)
     print(f"AGENT İŞƏ DÜŞDÜ ({datetime.now().strftime('%Y-%m-%d %H:%M:%S')}) | Əsas: {AI_PROVIDER}")
     print("#" * 50)
 
     seen = load_seen_news()
-    all_items = fetch_news(RSS_FEEDS, limit_per_feed=2)
+    all_items = fetch_news(RSS_FEEDS, limit_per_feed=3)
     new_items = [item for item in all_items if item["title"] not in seen][:max_events_per_run]
 
-    print(f"Cəmi {len(all_items)} xəbər tapıldı, {len(new_items)} ədədi yeni və emal olunacaq.\n")
+    print(f"Cəmi {len(all_items)} uyğun xəbər tapıldı, {len(new_items)} ədədi yeni və emal olunacaq.\n")
 
     if not new_items:
         print("Analiz olunacaq yeni xəbər yoxdur.\n")
@@ -347,6 +405,7 @@ def run_agent(min_score: int = 7, max_events_per_run: int = 6):
             score = 0
 
         if score >= min_score:
+            product_name = normalize_product_name(data.get("bank_product", ""))
             rec = {
                 "timestamp": datetime.now().isoformat(timespec="seconds"),
                 "event": src_item["title"],
@@ -354,7 +413,7 @@ def run_agent(min_score: int = 7, max_events_per_run: int = 6):
                 "importance_score": score,
                 "reason": data.get("reason", ""),
                 "target_segment": data.get("target_segment", ""),
-                "bank_product": data.get("bank_product", ""),
+                "bank_product": product_name,
                 "push_message": data.get("push_message", ""),
             }
             saved_recs.append(rec)
@@ -366,7 +425,7 @@ def run_agent(min_score: int = 7, max_events_per_run: int = 6):
             print(f"VACİBLİK BALI: {rec['importance_score']}/10")
             print(f"SƏBƏB: {rec['reason']}")
             print(f"SEQMENT: {rec['target_segment']}")
-            print(f"BANK MƏHSULU: {rec['bank_product']}")
+            print(f"ABB MƏHSULU: {rec['bank_product']}")
             print(f"PUSH MƏTNİ: {rec['push_message']}")
 
             send_telegram_message(format_telegram_alert(rec))
@@ -379,21 +438,21 @@ def run_agent(min_score: int = 7, max_events_per_run: int = 6):
 def test_telegram():
     """AI API istifadə etmədən Telegram bağlantısını test edir."""
     sample = {
-        "event": "Test xəbəri: Texnologiya səhmlərində dalğalanma",
-        "url": "https://www.bbc.com/news/business",
+        "event": "Test xəbəri: Yeni oyun konsolu və idman texnologiyaları",
+        "url": "https://www.theverge.com",
         "importance_score": 8,
-        "reason": "Bu, Telegram bot bağlantısını yoxlamaq üçün test bildirişidir.",
-        "target_segment": "İnvestorlar və aktiv kart istifadəçiləri",
-        "bank_product": "İnvestisiya hesabı və cashback kartı",
-        "push_message": "Bazarlardakı yenilikləri izləyin və fürsətləri dəyərləndirin!",
+        "reason": "Oyun və texnologiya sahəsində xərcləmə və taksit fürsəti.",
+        "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+        "bank_product": "TamKart Kredit / Taksit Kartı",
+        "push_message": "Yeni oyun və texnologiya yeniliklərini TamKart ilə hissə-hissə ödə!",
     }
     send_telegram_message(format_telegram_alert(sample))
 
 
 def start_scheduler():
-    schedule.every().day.at("09:30").do(run_agent, min_score=7, max_events_per_run=6)
-    schedule.every().day.at("14:30").do(run_agent, min_score=7, max_events_per_run=6)
-    schedule.every().day.at("19:30").do(run_agent, min_score=7, max_events_per_run=6)
+    schedule.every().day.at("09:30").do(run_agent, min_score=7, max_events_per_run=10)
+    schedule.every().day.at("14:30").do(run_agent, min_score=7, max_events_per_run=10)
+    schedule.every().day.at("19:30").do(run_agent, min_score=7, max_events_per_run=10)
 
     print("Zamanlayıcı aktivdir (09:30, 14:30, 19:30). Çıxmaq üçün Ctrl+C bas.")
     while True:
@@ -405,6 +464,6 @@ if __name__ == "__main__":
     if "--test-telegram" in sys.argv:
         test_telegram()
     elif "--once" in sys.argv:
-        run_agent(min_score=7, max_events_per_run=6)
+        run_agent(min_score=7, max_events_per_run=10)
     else:
         start_scheduler()
