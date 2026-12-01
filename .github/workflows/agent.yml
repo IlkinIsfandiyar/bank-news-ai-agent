@@ -2,8 +2,9 @@ name: ABB News AI Agent
 
 on:
   schedule:
-    - cron: "10 11 * * *"
-    - cron: "15 11 * * *"
+    - cron: "30 11 * * *"
+    - cron: "35 11 * * *"
+  workflow_dispatch: {}
 
 permissions:
   contents: write
