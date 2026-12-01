@@ -74,5 +74,75 @@
     "target_segment": "İnvestorlar, Texnologiya həvəskarları, Yüksək gəlirli müştərilər, Gənc peşəkarlar",
     "bank_product": "İnvestisiya hesabları, Səhm ticarəti, Texnologiya fondları, Portfel idarəçiliyi",
     "push_message": "Nvidia kimi texnologiya nəhənglərinin yüksəlişindən faydalanmaq istəyirsiniz? İnvestisiya imkanlarımızı kəşf edin!"
+  },
+  {
+    "timestamp": "2026-12-01T10:54:43",
+    "event": "Man City's guilty verdict and the growing concerns of their players",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Futbol dünyasında böyük klublardan birinin cəzalandırılması xəbəri idman həvəskarları üçün maraqlıdır.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Sevdiyiniz komandanın oyunlarını izləyərkən gündəlik xərclərinizdən keşbek qazanmaq üçün TamKart Debet kartını əldə edin!"
+  },
+  {
+    "timestamp": "2026-12-01T10:54:44",
+    "event": "Street Fighter Lands on Digital After Disappointing Box Office Run",
+    "url": "https://www.ign.com/articles/how-to-watch-street-fighter-reboot-streaming",
+    "importance_score": 7,
+    "reason": "Məşhur oyun seriyasının film adaptasiyasının rəqəmsal platformalara çıxışı oyun və film həvəskarları üçün maraqlıdır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Sevdiyiniz oyunların filmlərini və ya yeni oyunları TamKart Taksit Kartı ilə hissə-hissə ödəyərək əldə edin!"
+  },
+  {
+    "timestamp": "2026-12-01T10:54:44",
+    "event": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
+    "url": "https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
+    "importance_score": 9,
+    "reason": "Dünyanın ən çox gözlənilən oyunlarından biri olan GTA 6 haqqında rəsmi məlumat oyun sənayesi və həvəskarları üçün böyük əhəmiyyət kəsb edir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "GTA 6 kimi böyük oyunları və ya yeni konsolları TamKart Taksit Kartı ilə faizsiz hissə-hissə əldə edin!"
+  },
+  {
+    "timestamp": "2026-12-01T10:54:45",
+    "event": "How to get the Buckingham Jubilee in GTA 6",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
+    "importance_score": 7,
+    "reason": "GTA 6 oyununda xüsusi bir elementi əldə etməklə bağlı bələdçi oyunçular üçün faydalı məlumatdır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "GTA 6-da oyun təcrübənizi artırmaq üçün lazım olan hər şeyi TamKart Taksit Kartı ilə asanlıqla əldə edin!"
+  },
+  {
+    "timestamp": "2026-12-01T10:54:45",
+    "event": "The only Steam Deck dock you'll ever need is a very reasonable $22 today",
+    "url": "https://www.pcgamer.com/hardware/the-only-steam-deck-dock-youll-ever-need-is-a-very-reasonable-usd22-today/",
+    "importance_score": 8,
+    "reason": "Oyun konsolu aksesuarları və endirimlər haqqında xəbər texnologiya və oyun həvəskarları üçün cəlbedicidir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Yeni texnoloji cihazları və oyun aksesuarlarını TamKart Taksit Kartı ilə sərfəli şərtlərlə əldə edin!"
+  },
+  {
+    "timestamp": "2026-12-01T10:54:46",
+    "event": "DWP cyber attack likely carried out using AI, says Burnham",
+    "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Süni intellektin kibertəhlükəsizlik sahəsində istifadəsi ilə bağlı xəbər texnologiya və rəqəmsal xidmətlər maraqlıları üçün aktualdır.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Rəqəmsal təhlükəsizlik vacibdir! Biznesiniz üçün etibarlı onlayn ödəniş həlləri və Bizkart ilə xərclərinizi təhlükəsiz idarə edin."
+  },
+  {
+    "timestamp": "2026-12-01T10:54:46",
+    "event": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+    "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+    "importance_score": 7,
+    "reason": "Yeni texnoloji məhsulun dizaynı və funksionallığı istehlakçılar və texnologiya həvəskarları üçün maraqlıdır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Eviniz üçün yeni texnoloji cihazları və dizayn məhsullarını TamKart Taksit Kartı ilə asanlıqla əldə edin!"
   }
 ]
