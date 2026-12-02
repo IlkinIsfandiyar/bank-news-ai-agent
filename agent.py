@@ -3,6 +3,7 @@ import re
 import sys
 import json
 import time
+import random
 import urllib.request
 import urllib.error
 from datetime import datetime
@@ -39,7 +40,7 @@ if not gemini_client and not GROQ_API_KEY:
     print("[XƏTA] .env faylında nə GEMINI_API_KEY, nə də GROQ_API_KEY tapıldı.")
     sys.exit(1)
 
-# Böyüdülmüş RSS mənbələri: Dünya + Azərbaycan (İdman, Oyun, Texnologiya, İnkişaf/Biznes)
+# Böyüdülmüş RSS mənbələri: Dünya + Azərbaycan (İdman, Oyun, Texnologiya, Mədəniyyət/Trend, İnkişaf/Biznes)
 RSS_FEEDS = [
     # Dünya — İdman
     "https://feeds.bbci.co.uk/sport/rss.xml",
@@ -51,7 +52,10 @@ RSS_FEEDS = [
     "https://feeds.bbci.co.uk/news/technology/rss.xml",
     "https://techcrunch.com/feed/",
     "https://www.theverge.com/rss/index.xml",
-    # Azərbaycan — İdman, Texnologiya, İqtisadiyyat və İnkişaf
+    # Dünya — Mədəniyyət, Şou-biznes və Böyük Hadisələr
+    "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+    "https://feeds.bbci.co.uk/news/world/rss.xml",
+    # Azərbaycan — İdman, Texnologiya, İqtisadiyyat, Mədəniyyət və İnkişaf
     "https://oxu.az/rss",
     "https://apa.az/az/rss",
     "https://report.az/rss/",
@@ -59,13 +63,20 @@ RSS_FEEDS = [
     "https://qafqazinfo.az/rss",
 ]
 
-# İstənilməyən mövzular üçün açar sözlər (başlıqda olduqda xəbəri kənara qoyur)
+# Yalnız ağır/arzuolunmaz mövzular üçün açar sözlər (məşhur şəxslərin vəfatı və böyük hadisələr buraxılmır)
 BLOCKED_KEYWORDS = [
     "din", "dini", "məscid", "kilsə", "namaz", "hicab", "islam", "xristian", "ruhani",
     "siyasət", "siyasi", "seçki", "parlament", "deputat", "partiya", "müxalifət", "diplomatiya",
     "müharibə", "hərbi", "ordu", "raket", "atəşkəs", "sülh müqaviləsi", "cəbhə",
-    "polis", "cinayət", "məhkəmə", "həbs", "qəza", "ölüm", "hadisə", "kriminal",
-    "war", "military", "election", "parliament", "religion", "church", "mosque", "crime", "court"
+    "war", "military", "election", "parliament", "religion", "church", "mosque"
+]
+
+PUSH_STYLES = [
+    "Qısa, kəskin sualla başla və dərhal əsas nöqtəyə keç.",
+    "Kontrast yanaşması işlət: köhnə vərdişlə yeni reallıq arasındakı fərqi göstər.",
+    "Teleqraf üslubunda, dinamik və ritmik, amma təbii dildə yaz.",
+    "Hadisənin niyə məhz indi gündəmdə olduğunu 1-2 yığcam cümlə ilə vurğula.",
+    "Mədəni/emosional ton seç (şişirtməsiz, səmimi və oxunaqlı).",
 ]
 
 SEEN_FILE = "seen_news.json"
@@ -186,13 +197,23 @@ def fetch_news(urls: list[str], limit_per_feed: int = 3) -> list[dict]:
 def build_batch_prompt(events: list[dict]) -> str:
     numbered_events = "\n".join(f"{i + 1}. {ev['title']}" for i, ev in enumerate(events))
     products_block = format_products_for_prompt(ABB_PRODUCTS)
+    chosen_style = random.choice(PUSH_STYLES)
     return f"""
-Sən ABB (Azərbaycan Beynəlxalq Bankı) üçün xəbər analitiki və seqment üzrə push bildirişi hazırlayan AI agentsən.
+Sən ABB (Azərbaycan Beynəlxalq Bankı) üçün yaradıcı xəbər kuratoru və push bildiriş redaktorusan.
 Aşağıdakı xəbər siyahısının (həm Azərbaycan, həm də dünya xəbərləri var) HƏR BİRİNİ analiz et və nəticəni YALNIZ JSON array kimi qaytar.
 
-MÖVZU QAYDALARI:
-- Əsas hədəf mövzular: idman, oyun (gaming / esports / konsollar / oyun studiyaları), texnologiya, süni intellekt, rəqəmsal xidmətlər, inkişaf/təhsil/karyera və istehlak/biznes yenilikləri.
-- Din, siyasət, seçki, parlament/diplomatiya, müharibə/hərbi xəbərlər və kriminal/hadisə xəbərlərini analiz etsən belə, `importance_score` dəyərini MUTLƏQ 1 ilə 3 arasında ver.
+MÖVZU VƏ BAL QAYDALARI:
+1. Yüksək rezonanslı / maraqlı mövzulara (`7–10` bal verə bilərsən):
+   - İdman, oyun (gaming / esports / konsollar / studiyalar), texnologiya, süni intellekt, rəqəmsal xidmətlər, inkişaf/təhsil/karyera, istehlak və biznes yenilikləri.
+   - Məşhur artistlərin, musiqiçilərin, aktyorların və ya tanınmış şəxslərin vəfatı / xatirəsi və geniş ictimai rezonans doğuran böyük hadisələr.
+2. Din, siyasət, seçki, parlament/diplomatiya və müharibə/hərbi xəbərlərə `importance_score` dəyərini MUTLƏQ `1` ilə `3` arasında ver.
+
+KREATİV PUSH QAYDALARI:
+- Push mesajları bir-birinə oxşamasın; hər dəfə fərqli açılış və quruluş istifadə et.
+- Heç vaxt "Xəbər:", "Bildiriş:", "Diqqət:", "Salam," kimi eyni şablon girişlərlə başlama.
+- Xəbər məşhur şəxsin/artistin ölümü və ya böyük hadisədirsə, hörmətli və yerində bir ton seç; məhsul əlaqəsini məcburi və süni şəkildə zorlama, hadisənin öz mahiyyətinə və izləyici marağına uyğunlaşdır.
+- Bu run üçün əlavə üslub göstərişi: {chosen_style}
+- Push mətni 1-2 qısa, canlı cümlədən ibarət olsun (Azərbaycan dilində).
 
 ABB MƏHSUL KATALOQU (YALNIZ BU SİYAHIDAN SEÇ):
 {products_block}
@@ -201,9 +222,9 @@ Hər element üçün bu açarlar olsun:
 - index: xəbərin sıra nömrəsi (1-dən başlayan tam ədəd)
 - importance_score: 1-dən 10-a qədər tam ədəd
 - reason: vaciblik balının qısa səbəbi (Azərbaycan dilində)
-- target_segment: xəbərə ən uyğun ABB müştəri seqmenti (Azərbaycan dilində)
+- target_segment: xəbərə və ya hadisəyə ən uyğun auditoriya / ABB müştəri seqmenti (Azərbaycan dilində)
 - bank_product: YALNIZ yuxarıdakı ABB MƏHSUL KATALOQU siyahısından seçilmiş dəqiq məhsul adı (`name`)
-- push_message: seçilmiş ABB məhsuluna və xəbərə uyğun 1 cümləlik push bildiriş mətni (Azərbaycan dilində)
+- push_message: seçilmiş üsluba və xəbərə uyğun yaradıcı push bildiriş mətni (Azərbaycan dilində)
 
 Xəbərlər:
 {numbered_events}
@@ -251,7 +272,7 @@ def call_gemini_batch(prompt: str, max_retries: int = 2) -> list[dict]:
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
-                    temperature=0.2,
+                    temperature=0.65,
                 ),
             )
             print("Gemini cavabı alındı, JSON emal olunur...")
@@ -278,7 +299,7 @@ def call_groq_batch(prompt: str, max_retries: int = 2) -> list[dict]:
     url = "https://api.groq.com/openai/v1/chat/completions"
     body = json.dumps({
         "model": GROQ_MODEL,
-        "temperature": 0.2,
+        "temperature": 0.65,
         "messages": [
             {
                 "role": "system",
