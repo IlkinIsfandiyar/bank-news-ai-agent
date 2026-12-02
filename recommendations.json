@@ -164,5 +164,105 @@
     "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
     "bank_product": "TamKart Kredit / Taksit Kartı",
     "push_message": "Cyber Monday endirimlərindən yararlanın! TamKart Kredit ilə yeni TV-nizi indi alın, hissə-hissə ödəyin."
+  },
+  {
+    "timestamp": "2026-12-02T09:21:25",
+    "event": "Staying in London for 53 days - how Arsenal schedule compares to rivals",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "İdman xəbəri olduğu üçün futbol azarkeşləri və gündəlik xərcləyənlər üçün aktualdır.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Arsenal oyunlarını izləyərkən TamKart ilə xərclə, hər alış-verişdən keşbek qazan!"
+  },
+  {
+    "timestamp": "2026-12-02T09:21:26",
+    "event": "Did Man City make a mistake in selling Trafford to Leeds?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Futbol transfer bazarı və idman ictimaiyyətinin maraq dairəsindədir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "İdman atributlarını və sevdiyiniz məhsulları TamKart ilə 24 ayadək faizsiz taksitlə əldə edin!"
+  },
+  {
+    "timestamp": "2026-12-02T09:21:26",
+    "event": "Have England made most of lengthy World Cup qualification?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Dünya futbolu və seçmə mərhələ müzakirələri idmansevərlərin diqqətini çəkir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Dünya çempionatı həyəcanını TamKart-ın təqdim etdiyi üstünlüklər və keşbeklərlə yaşayın!"
+  },
+  {
+    "timestamp": "2026-12-02T09:21:26",
+    "event": "Alabama drops to No. 13, so who's on the CFP bubble?",
+    "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
+    "importance_score": 7,
+    "reason": "Amerika futbolu və kollec idmanı reytinqləri idman azarkeşləri üçün maraqlıdır.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "İdman səfərləri və ya şəxsi planlarınız üçün Onlayn Nağd Kreditlə ehtiyaclarınızı dərhal qarşılayın!"
+  },
+  {
+    "timestamp": "2026-12-02T09:21:27",
+    "event": "Manfred hopeful for '27 but notes players' lack of 'engagement' on cap proposal",
+    "url": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap",
+    "importance_score": 7,
+    "reason": "İdman biznesi və liqa idarəçiliyi ilə əlaqədar müzakirələr.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "İdman və biznes dünyasındakı yenilikləri izləyərkən ABB Prime-ın fərdi bankçılıq imkanlarından yararlanın."
+  },
+  {
+    "timestamp": "2026-12-02T09:21:27",
+    "event": "Alabama plummets out of 12-team CFP field, Indiana jumps back in at No. 11",
+    "url": "https://www.espn.com/college-football/story/_/id/50657985/alabama-12-team-cfp-field-indiana-no-11-latest-rankings",
+    "importance_score": 7,
+    "reason": "Kollec futbolundakı reytinq dəyişiklikləri idman azarkeşləri arasında populyardır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Sevdiyiniz idman oyunlarını izləmək üçün elektronika yeniliklərini TamKart ilə hissə-hissə alın!"
+  },
+  {
+    "timestamp": "2026-12-02T09:21:27",
+    "event": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
+    "url": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
+    "importance_score": 8,
+    "reason": "Gaming və populyar videooyun yeniliyi oyunçuların böyük marağına səbəb olur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Yeni oyun konsolları və oyun aksesuarlarını TamKart ilə partnyor mağazalarda faizsiz taksitlə alın!"
+  },
+  {
+    "timestamp": "2026-12-02T09:21:27",
+    "event": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
+    "url": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+    "importance_score": 7,
+    "reason": "Animasiya, oyun və pop-mədəniyyət dünyasındakı xəbər gənclər segmentinə uyğundur.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Əyləncə və hobbilerinizə etdiyiniz gündəlik xərclərdən TamKart ilə keşbek qazanın!"
+  },
+  {
+    "timestamp": "2026-12-02T09:21:28",
+    "event": "'Slopaganda' Is Oxford's Word of the Year",
+    "url": "https://www.ign.com/articles/slopaganda-is-oxfords-word-of-the-year",
+    "importance_score": 8,
+    "reason": "Texnologiya, rəqəmsal trendlər və dil/mədəniyyət yenilikləri geniş auditoriyanı əhatə edir.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Rəqəmsal trendlərə ayak uydurun, onlayn satışlarınızı E-commerce ekvayrinqi ilə asanlıqla idarə edin!"
+  },
+  {
+    "timestamp": "2026-12-02T09:21:28",
+    "event": "December is a surprisingly good month for updates and expansions to PC games you already own",
+    "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
+    "importance_score": 8,
+    "reason": "PC oyunları və rəqəmsal yeniliklər gaming seqmenti üçün əhəmiyyətlidir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Oyun təcrübənizi artırmaq üçün yeni PC komponentlərini TamKart taksit imkanı ilə dərhal yeniləyin!"
   }
 ]
