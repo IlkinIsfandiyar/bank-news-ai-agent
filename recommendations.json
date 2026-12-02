@@ -264,5 +264,45 @@
     "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
     "bank_product": "TamKart Kredit / Taksit Kartı",
     "push_message": "Oyun təcrübənizi artırmaq üçün yeni PC komponentlərini TamKart taksit imkanı ilə dərhal yeniləyin!"
+  },
+  {
+    "timestamp": "2026-12-02T09:22:27",
+    "event": "GTA 6 Legendary Animals: How to find the unique buck",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
+    "importance_score": 8,
+    "reason": "GTA 6 kimi qlobal oyun yenilikləri oyunçular və gənc istehlakçılar arasında böyük maraq doğurur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "GTA 6 oyununda yeni macəralara hazırlaşarkən, yeni oyun konsolu və ləvazimatlarını TamKart-la 24 ayadək faizsiz taksitlə əldə et!"
+  },
+  {
+    "timestamp": "2026-12-02T09:22:27",
+    "event": "GTA 6 Legendary Animals: How to find the unique black bear",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+    "importance_score": 8,
+    "reason": "Populyar videooyun seriyasının detalları oyun seqmentində aktiv müzakirə olunur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Oyun dünyasının ən son yeniliklərini qaçırmamaq üçün TamKart tərəfdaş mağazalarında taksit imkanlarından yararlan."
+  },
+  {
+    "timestamp": "2026-12-02T09:22:28",
+    "event": "Institute unsure AI-assisted mathematician can claim $1m prize",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Süni intellekt və texnologiya sahəsindəki milyonluq mükafat və elmi irəliləyişlər geniş maraq dairəsindədir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Süni intellekt və texnologiya xərclərinizi onlayn edərkən TamKart Debet ilə keşbek qazanın!"
+  },
+  {
+    "timestamp": "2026-12-02T09:22:28",
+    "event": "Itch.io announces indie game festival after Steam cancellation",
+    "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+    "importance_score": 8,
+    "reason": "İndie oyun festivalı və oyun platforması xəbəri oyun və gaming seqmenti üçün aktualdır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Yeni oyun festivallarına hazır olun, rəqəmsal alış-verişlərinizi TamKart-ın güzəşt müddəti ilə rahat edin."
   }
 ]
