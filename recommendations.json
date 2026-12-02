@@ -304,5 +304,45 @@
     "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
     "bank_product": "TamKart Kredit / Taksit Kartı",
     "push_message": "Yeni oyun festivallarına hazır olun, rəqəmsal alış-verişlərinizi TamKart-ın güzəşt müddəti ilə rahat edin."
+  },
+  {
+    "timestamp": "2026-12-02T09:57:44",
+    "event": "Emegha - the poster boy who could save Chelsea",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c61k900r0yleo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "İdman mövzusu yüksək rezonanslı və böyük auditoriya marağı doğurduğu üçün balı yuxarıdır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Futbol həyəcanı stadiondan ekranlara daşınır. Yeni transferlərin oyununu izləmək üçün texnologiyanı yeniləməyin əsl vaxtıdır."
+  },
+  {
+    "timestamp": "2026-12-02T09:57:45",
+    "event": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+    "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Məşhur aktyorun xatirəsi və ictimai rezonans doğuran böyük hadisədir.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Kino tarixinə imza atan əfsanəvi sənətkarın xatirəsini ehtiramla yad edirik. Sənət heç vaxt unudulmur."
+  },
+  {
+    "timestamp": "2026-12-02T09:57:45",
+    "event": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Tanınmış şəxsin vəfatı və qlobal miqyasda böyük ictimai rezonans doğuran hadisədir.",
+    "target_segment": "Yığım və əmanət edən müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "Maliyyə dünyasının ikonası Uorren Baffetin xatirəsinə hörmətlə. Hər bir ağıllı investisiya gələcəyə qoyulan təməldir."
+  },
+  {
+    "timestamp": "2026-12-02T09:57:45",
+    "event": "“Xəzər-Qara dəniz-Avropa Yaşıl Enerji Dəhlizi” layihəsinin icra vəziyyəti nəzərdən keçirilib (FOTO)",
+    "url": "https://az.trend.az/business/green-economy/4253126.html",
+    "importance_score": 7,
+    "reason": "Yaşıl enerji və inkişaf layihələrinin müzakirəsi biznes və iqtisadiyyat üçün əhəmiyyətlidir.",
+    "target_segment": "İdxal-ixrac, logistika və korporativ ticarət şirkətləri",
+    "bank_product": "Akkreditiv, İnkasso və Faktoring",
+    "push_message": "Yaşıl enerji dəhlizi layihəsi ölkənin gələcək ticarət və logistika potensialını gücləndirir."
   }
 ]
