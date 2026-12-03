@@ -444,5 +444,105 @@
     "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
     "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
     "push_message": "Texnologiya nəhənglərinin süni intellekt təhlükəsizliyi ilə bağlı təcili çağırışı rəqəmsal sektoru hərəkətə gətirib. Biznesini rəqəmsal risklərdən qoruyaraq etibarlı ekvayrinq həlləri ilə idarə et."
+  },
+  {
+    "timestamp": "2026-12-03T13:48:22",
+    "event": "I can do better when racing Leclerc, says Hamilton",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Formula 1 və idman yenilikləri geniş ictimai maraq doğurduğu üçün yüksək rezonanslı mövzu olaraq qiymətləndirilib.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Hamilton və Leklerkin mübarizəsi yenidən Formula 1 azarkeşlərini ekran qarşısına toplayır. Bu sürətli həyəcanı TamKart-ın sərfəli taksit imkanları ilə yaşayın!"
+  },
+  {
+    "timestamp": "2026-12-03T13:48:22",
+    "event": "Rockstar Hinted At GTA 6's Big Early Game Twist Without Any Of Us Realizing",
+    "url": "https://www.ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing",
+    "importance_score": 9,
+    "reason": "Gaming və oyun sənayesinin qlobal tendensiyası olaraq böyük oxucu kütləsi və maraq qazanır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "GTA 6 ətrafındakı gizli detallar oyun dünyasında yeni müzakirələrə səbəb olub. Yeni oyun mövsümünə hazırlığı TamKart-ın hissə-hissə ödəniş üstünlüyü ilə edin."
+  },
+  {
+    "timestamp": "2026-12-03T13:48:22",
+    "event": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Süni intellekt və texnologiya liderlərinin açıqlamaları hazırda qlobal texnologiya gündəminin mərkəzindədir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Jensen Huang-ın ictimai dinləmədəki açıqlamaları süni intellektin gələcəyini yenidən formalaşdırır. Texnologiya xərclərinizi TamKart debet ilə daha faydalı edin."
+  },
+  {
+    "timestamp": "2026-12-03T13:48:23",
+    "event": "2026 showed that Windows cannot be Xbox",
+    "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+    "importance_score": 8,
+    "reason": "Texnologiya və rəqəmsal platformaların inkişafı geniş oxucu kütləsinin diqqət mərkəzindədir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Windows və Xbox strategiyasındakı son dəyişikliklər rəqəmsal dünyada yeni müzakirələr açır. Gündəlik rəqəmsal xərclərinizdə keşbek qazanmağa davam edin."
+  },
+  {
+    "timestamp": "2026-12-03T13:48:23",
+    "event": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "importance_score": 8,
+    "reason": "Rəqəmsal təhlükəsizlik və qabaqcıl texnologiya yenilikləri hazırda bütün texnologiya bazarında əsas prioritetdir.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Aparıcı süni intellekt şirkətlərinin qlobal şifrələmə çağırışı rəqəmsal təhlükəsizliyi ön plana çıxarır. Maliyyə ehtiyaclarınız üçün isə Onlayn Nağd Kredit hər zaman əlçatandır."
+  },
+  {
+    "timestamp": "2026-12-03T13:48:24",
+    "event": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+    "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+    "importance_score": 7,
+    "reason": "Texnologiya nəhənglərinin daxili prosesləri və hüquqi xəbərləri İT sektorunda böyük maraq doğurur.",
+    "target_segment": "Yığım və əmanət edən müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "Nvidia ətrafındakı son hüquqi xəbərlər bazar diqqətini yenidən texnologiya sektoruna yönəldib. Yığım planlarınızı isə rəqəmsal imkanlarla gücləndirin."
+  },
+  {
+    "timestamp": "2026-12-03T13:48:24",
+    "event": "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
+    "url": "https://www.bbc.co.uk/news/articles/cr3wgzeq9pzeo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Məşhur aktyorun vəfatı ictimaiyyətdə geniş rezonans doğurduğu üçün hörmətli yanaşma tələb edir.",
+    "target_segment": "Uzunmüddətli və stabil gəlir axtaran əmanətçilər",
+    "bank_product": "Klassik Əmanət",
+    "push_message": "Unudulmaz aktyor Chi McBride-ın vəfatı kino dünyasını yasa boğdu. Sənətkarın xatirəsini hörmətlə yad edirik."
+  },
+  {
+    "timestamp": "2026-12-03T13:48:24",
+    "event": "How Sir Michael Caine had the last laugh with his film flops",
+    "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Kino sənətinin tanınmış simasının həyat yolu geniş izləyici kütləsi tərəfindən maraqla qarşılanır.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Ser Michael Caine-in kinematoqrafiyadakı unikal karyerası hələ də ilham mənbəyidir. Premium həyat tərzini sevənlər üçün xüsusi imkanlar ABB Prime-da."
+  },
+  {
+    "timestamp": "2026-12-03T13:48:25",
+    "event": "Hit songwriter Kamille to represent UK at Eurovision 2027",
+    "url": "https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Musiqi və mədəniyyət sahəsindəki qlobal yeniliklər geniş izləyici kütləsinin marağındadır.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Avroviziya səhnəsində Böyük Britaniyanı təmsil edəcək yeni ad musiqi gündəmini zəbt edib. Mədəniyyət və əyləncə xərclərinizdə keşbek qazanın."
+  },
+  {
+    "timestamp": "2026-12-03T13:48:25",
+    "event": "Record-breaking El Niño pushes global temperatures to new heights",
+    "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Qlobal iqlim dəyişikliyi və təbiət hadisələri hazırda bütün dünyada ən çox müzakirə olunan aktual mövzulardandır.",
+    "target_segment": "Yığım və əmanət edən müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "Rekord qıran qlobal temperatur dəyişiklikləri ekoloji tarazlığın nə qədər vacib olduğunu göstərir. Gələcəyiniz üçün rəqəmsal yığımlarınızı indi planlayın."
   }
 ]
