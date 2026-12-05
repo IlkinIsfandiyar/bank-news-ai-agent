@@ -734,5 +734,75 @@
     "target_segment": "Mikro və fərdi sahibkarlar",
     "bank_product": "ABB Biz — VÖEN ilə Onlayn Mikro Kredit",
     "push_message": "Dəyişən dünya düzənində biznesinizi texnologiya ilə gücləndirin. VÖEN sahibləri üçün onlayn dəstək hazır."
+  },
+  {
+    "timestamp": "2026-12-05T19:29:16",
+    "event": "Meet the face behind a viral AI chatbot",
+    "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Süni intellekt texnologiyaları və rəqəmsal yeniliklər ictimaiyyət arasında yüksək maraq doğurur.",
+    "target_segment": "Texnologiya həvəskarları və rəqəmsal xidmətlərdən istifadə edən müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Süni intellekt dünyasındakı son yeniliklərdən xəbərdar olarkən, gündəlik xərclərində də ağıllı qərarlar ver. Keşbek qazanmaq indi daha asandır!"
+  },
+  {
+    "timestamp": "2026-12-05T19:29:16",
+    "event": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+    "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+    "importance_score": 7,
+    "reason": "Müasir texnologiya trendləri və rəqəmsal həyat tərzi geniş oxucu kütləsinin diqqətini çəkir.",
+    "target_segment": "Rəqəmsal alətlərdən aktiv istifadə edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Texnologiya həyatımızın ayrılmaz hissəsinə çevrilib; ehtiyac duyduğun yeni qadcetləri faizsiz taksitlə əldə et."
+  },
+  {
+    "timestamp": "2026-12-05T19:29:17",
+    "event": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+    "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+    "importance_score": 9,
+    "reason": "Oyun (gaming) və konsol sahəsindəki nostalji və məhsul yenilikləri yüksək rezonanslı mövzulardandır.",
+    "target_segment": "Oyun və konsol həvəskarları, gənc fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Oyun otağına nostaljik bir toxunuş etmək istəyirsənsə, sevdiyin məhsulları 24 ayadək taksitlə sifariş ver."
+  },
+  {
+    "timestamp": "2026-12-05T19:29:17",
+    "event": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "importance_score": 8,
+    "reason": "Robototexnika və gələcəyin texnologiyaları inkişaf yönümlü maraqlı mövzulardandır.",
+    "target_segment": "İnnovasiyaları izləyən və texnologiyaya maraq göstərən müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Gələcəyin texnologiyalarına investisiya qoymaq və ya şəxsi layihələrini reallaşdırmaq indi daha əlçatandır."
+  },
+  {
+    "timestamp": "2026-12-05T19:29:18",
+    "event": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+    "url": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Pop mədəniyyət və məşhur simaların həyatı geniş ictimaiyyət tərəfindən maraqla izlənilir.",
+    "target_segment": "Gündəlik xərcləri olan və mədəniyyət yeniliklərini izləyən müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Pop-mədəniyyət hadisələrini izləyərkən hər alış-verişindən faydalı keşbek qazanmağı unutma."
+  },
+  {
+    "timestamp": "2026-12-05T19:29:18",
+    "event": "Celine Dion announces first UK concerts in eight years",
+    "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Məşhur artistin qayıdışı və musiqi aləmindəki böyük hadisə geniş rezonans doğurur.",
+    "target_segment": "Səyahət və mədəniyyət tədbirlərini sevən fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Sevdiyiniz sənətçinin konsertinə bilet alıb səyahət etmək planınız varsa, nağd kredit imkanlarımız sizinlədir."
+  },
+  {
+    "timestamp": "2026-12-05T19:29:19",
+    "event": "Akademik Milli Dram Teatrında premyera: “Ana” (FOTO)",
+    "url": "https://az.trend.az/azerbaijan/society/4254467.html",
+    "importance_score": 7,
+    "reason": "Yerli mədəniyyət, teatr premyerası və incəsənət sahəsindəki yeniliklərdir.",
+    "target_segment": "Teatr və yerli mədəniyyət tədbirlərini sevən müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Mədəniyyət həftəsonunuzu planlaşdırarkən teatr biletlərinizi TamKart ilə alıb keşbek qazanın."
   }
 ]
