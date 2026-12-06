@@ -894,5 +894,75 @@
     "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
     "bank_product": "TamKart Debet və Faydalı Keşbek",
     "push_message": "Keçmişdə ən yaxşıları seçmək çətin idi, indi isə ən faydalısını tapmaq çox sadədir. Gündəlik xərclərinizdə TamKart Debet ilə hər zaman qazanan tərəf olun."
+  },
+  {
+    "timestamp": "2026-12-06T19:29:18",
+    "event": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of madness",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "İdman sahəsində baş verən gözlənilməz hadisə və ictimai rezonans doğuran peşəkar üzr istəmə anı.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "İdman dünyasında bəzən emosiyalar sərhəd tanımır. İstənilən ani dəyişikliyə hazırlıqlı olmaq üçün TamKart həmişə yanındadır."
+  },
+  {
+    "timestamp": "2026-12-06T19:29:19",
+    "event": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Süni intellekt və qlobal kibertəhlükəsizlik sahəsində strateji əhəmiyyətli texnoloji kəşf.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Texnologiya dünyası yeni kəşflərlə dəyişir. Rəqəmsal xərclərinizi təhlükəsiz və qazanc dolu etmək isə indi daha asandır."
+  },
+  {
+    "timestamp": "2026-12-06T19:29:19",
+    "event": "Apple could build an App Store for AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "importance_score": 8,
+    "reason": "Texnologiya nəhəngi Apple-ın süni intellekt agentləri üçün yeni bazar yaratmaq ehtimalı.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "İnnovasiyalar biznesin gələcəyini formalaşdırır. Onlayn satışlarınızı təkmilləşdirmək üçün müasir həllər seçin."
+  },
+  {
+    "timestamp": "2026-12-06T19:29:20",
+    "event": "The uncredited father of the CD has died",
+    "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+    "importance_score": 7,
+    "reason": "Musiqi və texnologiya tarixinə böyük töhfə vermiş mühüm şəxsin vəfatı ilə bağlı xatirə.",
+    "target_segment": "Yığım və əmanət edən müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "Bəzi kəşflər tarixdə əbədi iz qoyur. Gələcəyiniz üçün etibarlı təməlləri isə bu gündən qurun."
+  },
+  {
+    "timestamp": "2026-12-06T19:29:20",
+    "event": "YouTube is demonetizing AI music",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "importance_score": 8,
+    "reason": "Rəqəmsal musiqi və süni intellekt tendensiyaları üzrə platforma siyasətinin dəyişməsi.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Yaradıcı sənayedə yeni qaydalar tətbiq olunur. Trendləri izləyənlər üçün isə imkanlar həmişə sərhədsizdir."
+  },
+  {
+    "timestamp": "2026-12-06T19:29:21",
+    "event": "The Disney star who turned Eurovision setback into pop success",
+    "url": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Mədəniyyət və səhnə sənətində uğurlu dönüş və populyarlıq qazanan sənətçi hekayəsi.",
+    "target_segment": "Uzunmüddətli və stabil gəlir axtaran əmanətçilər",
+    "bank_product": "Klassik Əmanət",
+    "push_message": "Səbir və əzmkarlıq hər zaman istənilən nəticəni qazandırır. Gəlirləriniz də hər zaman sabit və etibarlı olsun."
+  },
+  {
+    "timestamp": "2026-12-06T19:29:22",
+    "event": "“Winter Fairytale” – gimnastikanın sehrli qış nağılına yekun vuruldu (FOTO)",
+    "url": "https://az.trend.az/azerbaijan/sports/4254560.html",
+    "importance_score": 7,
+    "reason": "Yerli idman və gimnastikanın təbliği, həmçinin bayram ab-havalı mədəni tədbir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Hər qış nağılı kimi, bu bayram da xoş təəssüratlarla yadda qaldı. Gündəlik xərclərinizi isə xoş anlara çevirmək asandır."
   }
 ]
