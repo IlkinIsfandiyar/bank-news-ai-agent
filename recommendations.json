@@ -1144,5 +1144,95 @@
     "target_segment": "Kinosevərlər və aktiv kart istifadəçiləri",
     "bank_product": "TamKart Debet və Faydalı Keşbek",
     "push_message": "İlin ən yaxşı filmləri məlum oldu, müzakirələr sürətlə yayılır. Kinoteatr və əyləncə xərclərinizi faydalı edin."
+  },
+  {
+    "timestamp": "2026-12-08T22:35:40",
+    "event": "Klitschko predicts victory for 'powerhouse' Joshua",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "İdman sahəsində populyar boksçuların proqnozu böyük oxucu marağı doğurur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Kliçko Coşuanın qələbəsini proqnozlaşdırdı. İdman azartını TamKart taksitləri ilə idman mallarında yaşayın!"
+  },
+  {
+    "timestamp": "2026-12-08T22:35:41",
+    "event": "Manchester City say their defence is irrefutable - this is their argument",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Futbol klubunun strateji müdafiə arqumentləri azarkeşlər arasında geniş müzakirə olunur.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Mançester Siti müdafiəsini qoruyur. Gündəlik xərclərinizi TamKart debet ilə güvəndə saxlayın, keşbek qazanın!"
+  },
+  {
+    "timestamp": "2026-12-08T22:35:41",
+    "event": "PlayStation Gives Publishers Until December 1, 2027 to Submit Orders for Physical Game Discs",
+    "url": "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs",
+    "importance_score": 8,
+    "reason": "Gaming sənayesində fiziki disklərin gələcəyi ilə bağlı böyük texnoloji yenilikdir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "PlayStation-dan fiziki disklər üçün son tarix açıqlandı. Yeni oyunları TamKart-la 24 ayadək taksitlə əldə edin!"
+  },
+  {
+    "timestamp": "2026-12-08T22:35:42",
+    "event": "Marvel's Nova Movie Finds Its Director in Michael Waldron",
+    "url": "https://www.ign.com/articles/marvels-nova-movie-finds-its-director-in-michael-waldron",
+    "importance_score": 8,
+    "reason": "Kino və Marvel kainatı pop-mədəniyyətdə yüksək rezonans doğuran əsas mövzulardandır.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Marvel-in 'Nova' filminin rejissoru bəlli oldu. Kino səfərlərinizi TamKart keşbekləri ilə daha sərfəli edin!"
+  },
+  {
+    "timestamp": "2026-12-08T22:35:42",
+    "event": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
+    "url": "https://www.ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers",
+    "importance_score": 9,
+    "reason": "GTA 6 oyunçular arasında qlobal miqyasda nəhəng həyəcan və spekulyasiyalar yaradır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "GTA 6 sui-qəsd nəzəriyyələri hər yeri bürüdü. Yeni oyun təcrübəsinə TamKart tərəfdaşları ilə hazırsınızmı?"
+  },
+  {
+    "timestamp": "2026-12-08T22:35:43",
+    "event": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
+    "url": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
+    "importance_score": 8,
+    "reason": "Gaming dünyasının tanınmış studiyasının açıqlamaları oyunçular tərəfindən yaxından izlənilir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Bungie oyunçuların narazılığını haqlı saydı. Gaming ehtiyaclarınız üçün TamKart fasiləsiz dəstək verir!"
+  },
+  {
+    "timestamp": "2026-12-08T22:35:43",
+    "event": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
+    "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+    "importance_score": 8,
+    "reason": "Nəhəng oyun yeniləməsi və buraxılışı oyun sektoru üçün əhəmiyyətli hadisədir.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Path of Exile 2-nin 36 min sözlük yeniləməsi gəlir. Onlayn oyun satışlarınızı E-commerce ekvayrinqi ilə asanlaşdırın!"
+  },
+  {
+    "timestamp": "2026-12-08T22:35:44",
+    "event": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
+    "url": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
+    "importance_score": 8,
+    "reason": "Populyar serial adaptasiyaları böyük izləyici kütləsi və əyləncə sektoru marağı doğurur.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Fallout serialı Vault-da yeni şouya hazırlaşır. Əyləncə xərclərinizdən TamKart ilə keşbek qazanın!"
+  },
+  {
+    "timestamp": "2026-12-08T22:35:44",
+    "event": "World on borrowed time with AI safety, Microsoft warns",
+    "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Süni intellekt təhlükəsizliyi ilə bağlı qlobal texnologiya nəhənginin xəbərdarlığı yüksək aktuallıq daşıyır.",
+    "target_segment": "Mikro və fərdi sahibkarlar",
+    "bank_product": "ABB Biz — VÖEN ilə Onlayn Mikro Kredit",
+    "push_message": "Süni intellekt təhlükəsizliyində vaxt daralır. Biznesinizi rəqəmsal dövrə ABB Biz onlayn həlləri ilə qoruyun!"
   }
 ]
