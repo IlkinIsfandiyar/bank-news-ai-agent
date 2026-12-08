@@ -1064,5 +1064,85 @@
     "target_segment": "Mikro və fərdi sahibkarlar",
     "bank_product": "ABB Biz — VÖEN ilə Onlayn Mikro Kredit",
     "push_message": "Nvidia rəhbərliyi ətrafındakı son xəbərlər qlobal texnologiya bazarlarında diqqətlə izlənilir. Biznesini qlobal standartlara uyğun böyütmək istəyən sahibkarlar üçün ABB Biz dəstəkdir."
+  },
+  {
+    "timestamp": "2026-12-08T00:45:05",
+    "event": "Seven key questions about the UK's social media ban for under-16s",
+    "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Uşaqların sosial şəbəkələrdən istifadəsinə qadağa qlobal miqyasda valideynlərin və cəmiyyətin diqqət mərkəzindədir, bu da rəqəmsal təhlükəsizlik mövzusunu aktuallaşdırır.",
+    "target_segment": "Fərdi / Valideynlər və gənc ailələr",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Uşaqların rəqəmsal təhlükəsizliyi gündəmin əsas mövzusuna çevrilib. Gündəlik xərclərinizi idarə edərkən ailə büdcənizi TamKart faydaları ilə qoruyun."
+  },
+  {
+    "timestamp": "2026-12-08T00:45:06",
+    "event": "UK social media ban for under-16s to start on 26 May",
+    "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Mayın 26-dan qüvvəyə minəcək yaş məhdudiyyəti qərarı beynəlxalq səviyyədə geniş müzakirə olunur və tətbiq olunma tarixi dəqiqləşib.",
+    "target_segment": "Fərdi / Valideynlər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Sosial şəbəkə qadağasının tarixi artıq bəllidir və valideynlər övladlarının rəqəmsal vərdişlərinə yenidən baxırlar. Gözlənilməz ehtiyaclarınız üçün isə 70 000 AZN-dək onlayn kredit yanınızdadır."
+  },
+  {
+    "timestamp": "2026-12-08T00:45:06",
+    "event": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+    "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+    "importance_score": 9,
+    "reason": "Legonun 3D çap olunmuş hissələri istehsal etməsi texnologiya və istehsalat sahəsində böyük innovasiya olaraq diqqət çəkir.",
+    "target_segment": "Texnologiya həvəskarları və fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "İnnovativ 3D texnologiyaları artıq gündəlik həyatımıza tətbiq olunur. Yeni texnoloji yenilikləri TamKart-ın 24 ayadək faizsiz taksit imkanı ilə əldə edin."
+  },
+  {
+    "timestamp": "2026-12-08T00:45:07",
+    "event": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+    "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+    "importance_score": 8,
+    "reason": "Gaming sahəsində qiymət səhvinin üzə çıxması oyunçular və texnologiya bazarı tərəfindən böyük maraqla izlənilir.",
+    "target_segment": "Gaming və texnologiya həvəskarları",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Oyun bazarındakı bu qiymət müzakirələri hər kəsin diqqətini cəlb edib. İstədiyiniz oyun konsolunu və texnologiyanı taksitlə rahat alın."
+  },
+  {
+    "timestamp": "2026-12-08T00:45:07",
+    "event": "Here are the first photos from NASA’s new Roman Space Telescope",
+    "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+    "importance_score": 9,
+    "reason": "NASA-nın yeni kosmik teleskopundan ilk fotoşəkillərin yayımlanması elm və astronomiya dünyasında əsas hadisədir.",
+    "target_segment": "Elm və texnologiya izləyiciləri",
+    "bank_product": "DigiDeposit",
+    "push_message": "Bəşəriyyət kosmosun yeni dərinliklərini kəşf edir, elm sürətlə inkişaf edir. Gələcəyiniz üçün rəqəmsal yığımlarınızı indi planlaşdırın."
+  },
+  {
+    "timestamp": "2026-12-08T00:45:07",
+    "event": "I'm A Celebrity 2026 winner crowned in series final",
+    "url": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Məşhur realiti-şounun finalı və qalibin elan olunması televiziya izləyiciləri arasında yüksək rezonans doğurub.",
+    "target_segment": "Gündəlik xərcləyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Şou-biznesin ən çox danışılan final həyəcanı yaşandı. Gündəlik xərclərinizdə keşbek qazanaraq hər anın dadını çıxarın."
+  },
+  {
+    "timestamp": "2026-12-08T00:45:08",
+    "event": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
+    "url": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Qızıl Qlobus nominasiyalarının açıqlanması kino dünyasında mükafat mövsümünün start götürməsi deməkdir.",
+    "target_segment": "Kinosevərlər və fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Hollywood-da qırmızı xalı mövsümü rəsmən başladı və film müzakirələri qızışdı. İstirahət və əyləncə xərclərinizdə keşbek qazanın."
+  },
+  {
+    "timestamp": "2026-12-08T00:45:08",
+    "event": "Golden Globes: The full list of nominations",
+    "url": "https://www.bbc.co.uk/news/articles/cx5y1jqn0vg9o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Bütün nominasiya siyahısının dərc olunması kinosevərlərin və media qurumlarının diqqət mərkəzindədir.",
+    "target_segment": "Kinosevərlər və aktiv kart istifadəçiləri",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "İlin ən yaxşı filmləri məlum oldu, müzakirələr sürətlə yayılır. Kinoteatr və əyləncə xərclərinizi faydalı edin."
   }
 ]
