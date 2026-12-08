@@ -1234,5 +1234,85 @@
     "target_segment": "Mikro və fərdi sahibkarlar",
     "bank_product": "ABB Biz — VÖEN ilə Onlayn Mikro Kredit",
     "push_message": "Süni intellekt təhlükəsizliyində vaxt daralır. Biznesinizi rəqəmsal dövrə ABB Biz onlayn həlləri ilə qoruyun!"
+  },
+  {
+    "timestamp": "2026-12-08T22:37:02",
+    "event": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+    "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Pərakəndə nəhənglərinin kiberhücuma məruz qalması biznes təhlükəsizliyi və rəqəmsal ekvayrinq riskləri baxımından yüksək əhəmiyyət daşıyır.",
+    "target_segment": "Biznes / Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Böyük şəbəkələrə kiberhücumlar biznesdə təhlükəsizliyi ön plana çıxarır. E-commerce ekvayrinqimizlə satışlarınızı qoruyun."
+  },
+  {
+    "timestamp": "2026-12-08T22:37:02",
+    "event": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "importance_score": 8,
+    "reason": "Süni intellekt və kibertəhlükəsizlik sahəsindəki qabaqcıl qərarlar texnologiya dünyasında rezonans doğurur.",
+    "target_segment": "Fərdi / Texnologiya və innovasiya ilə maraqlananlar",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Süni intellekt dünyasında təhlükəsizlik qaydaları sərtləşir. Texnoloji yenilikləri izləmək üçün onlayn kredit bir toxunuşdadır."
+  },
+  {
+    "timestamp": "2026-12-08T22:37:02",
+    "event": "Apple’s robot HomeView may launch next year",
+    "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+    "importance_score": 8,
+    "reason": "Apple-ın yeni ev robotu texnologiya bazarında və pərakəndə seqmentində böyük maraq yaradır.",
+    "target_segment": "Fərdi / Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Apple-dan yeni ev robotu gəlir! Ən son texnoloji yenilikləri TamKart-ın taksit imkanları ilə əldə edin."
+  },
+  {
+    "timestamp": "2026-12-08T22:37:03",
+    "event": "Brand-new PS5 games can ship on disc in 2028",
+    "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+    "importance_score": 8,
+    "reason": "Gaming və konsol sənayesinin gələcəyi ilə bağlı xəbərlər oyunçular və pərakəndə elektronikalar üçün aktualdır.",
+    "target_segment": "Fərdi / Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Yeni nəsil oyunlar diskdə qayıdır. Oyun dünyasının yeniliklərini TamKart ilə 24 ayadək taksitlə alın."
+  },
+  {
+    "timestamp": "2026-12-08T22:37:03",
+    "event": "Batman and Daredevil comic book author Frank Miller dies at 69",
+    "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Məşhur komiks müəllifi Frank Millerin vəfatı qlobal mədəniyyət və incəsənət ictimaiyyətində dərin kədər doğuran böyük hadisədir.",
+    "target_segment": "Fərdi / Geniş ictimaiyyət və incəsənətsevərlər",
+    "bank_product": "Klassik Əmanət",
+    "push_message": "Əfsanəvi komiks yaradıcısı Frank Miller dünyasını dəyişdi. Sənət ustadının xatirəsini ehtiramla yad edirik."
+  },
+  {
+    "timestamp": "2026-12-08T22:37:04",
+    "event": "Louise Minchin says she had toes removed after Arctic challenge",
+    "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Ekstremal çağırışlar və səyahət təcrübələri cəmiyyətdə maraq doğuran həyat tərzi xəbərlərindəndir.",
+    "target_segment": "Fərdi / Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Böyük sərgüzəştlər cəsarət tələb edir. Yeni səyahətlər və məqsədlər üçün nağd kredit yanınızdadır."
+  },
+  {
+    "timestamp": "2026-12-08T22:37:05",
+    "event": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Qlobal çip tədarükü və ixrac nəzarəti ilə bağlı qanun pozuntuları biznes və texnologiya bazarını silkələyir.",
+    "target_segment": "Biznes / İdxal-ixrac, logistika və korporativ ticarət şirkətləri",
+    "bank_product": "Akkreditiv, İnkasso və Faktoring",
+    "push_message": "Qlobal tədarük zəncirində qaydalar sərtləşir. Xarici ticarətdə hesablaşmalarınızı akkreditivlə tam təhlükəsiz edin."
+  },
+  {
+    "timestamp": "2026-12-08T22:37:05",
+    "event": "UEFA Çempionlar Liqasının Liqa mərhələsində VI turun oyunları keçirilib",
+    "url": "https://az.trend.az/azerbaijan/sports/4255363.html",
+    "importance_score": 9,
+    "reason": "UEFA Çempionlar Liqası matçları milyonlarla azarkeşin diqqət mərkəzində olan yüksək rezonanslı idman hadisəsidir.",
+    "target_segment": "Fərdi / İdmansevərlər və gündəlik xərc edənlər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Çempionlar Liqasında həyəcan pik həddədir! Matç gecəsindəki xərclərinizdən TamKart ilə keşbek qazanın."
   }
 ]
