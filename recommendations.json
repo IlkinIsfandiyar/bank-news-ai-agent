@@ -1414,5 +1414,65 @@
     "target_segment": "Mikro və fərdi sahibkarlar",
     "bank_product": "ABB Biz — VÖEN ilə Onlayn Mikro Kredit",
     "push_message": "Köhnə korporativ idarəetmə üsulları artıq dəyişir, biznesinizdə isə ABB Biz ilə hər zaman bir addım öndə olun."
+  },
+  {
+    "timestamp": "2026-12-10T01:43:11",
+    "event": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+    "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Kiberhücum və fərdi məlumatların oğurlanması rəqəmsal təhlükəsizlik mövzusunu aktuallaşdırır.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Kiberhücumlar rəqəmsal təhlükəsizliyi önə çəkir. Onlayn əməliyyatlarını etibarlı ekvayrinqlə qoru!"
+  },
+  {
+    "timestamp": "2026-12-10T01:43:11",
+    "event": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Microsoft proqram təminatındakı boşluq bizneslərin İT təhlükəsizliyinə birbaşa təsir edir.",
+    "target_segment": "Mikro və fərdi sahibkarlar",
+    "bank_product": "ABB Biz — VÖEN ilə Onlayn Mikro Kredit",
+    "push_message": "Sistem boşluqları biznesini riskə atmaya. Texnoloji yenilikləri izlə, xərclərini nəzarətdə saxla."
+  },
+  {
+    "timestamp": "2026-12-10T01:43:12",
+    "event": "House House confirms it pulled Untitled Goose Game from Xbox",
+    "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+    "importance_score": 7,
+    "reason": "Oyun sənayesində tanınmış studiyanın platforma qərarları gaming auditoriyasında geniş rezonans doğurur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Yeni konsol oyunları və hobbilər üçün fürsətləri qaçırma. TamKart-la taksitlə əldə et!"
+  },
+  {
+    "timestamp": "2026-12-10T01:43:12",
+    "event": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "importance_score": 9,
+    "reason": "Süni intellekt və ChatGPT-nin yeni təhlükəsizlik funksiyaları qlobal texnologiya gündəminin mərkəzindədir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Süni intellekt dünyası sürətlə yenilənir. Gündəlik rəqəmsal xərclərində faydalı keşbek qazan!"
+  },
+  {
+    "timestamp": "2026-12-10T01:43:12",
+    "event": "Dune: Part Three ends the trilogy in breathtaking form",
+    "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+    "importance_score": 8,
+    "reason": "Kino sənayesinin kult əsərlərindən olan filmin finalı geniş kütlələrin və incəsənət sevərlərin diqqətini çəkir.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Kino premyeraları və eksklüziv tədbirlər başlanır. ABB Prime ilə həyatın dadını çıxar!"
+  },
+  {
+    "timestamp": "2026-12-10T01:43:13",
+    "event": "'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut",
+    "url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Tanınmış aktyorun karyerasındakı yeni mərhələ və böyük layihələrə qoşulması populyar mədəniyyət marağı doğurur.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Ulduzların yeni səhnə debütləri ilham verir. Sən də imtiyazlı dünyamıza qoşul!"
   }
 ]
