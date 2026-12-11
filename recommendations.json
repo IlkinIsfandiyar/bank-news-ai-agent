@@ -1474,5 +1474,95 @@
     "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
     "bank_product": "ABB Prime",
     "push_message": "Ulduzların yeni səhnə debütləri ilham verir. Sən də imtiyazlı dünyamıza qoşul!"
+  },
+  {
+    "timestamp": "2026-12-11T04:39:15",
+    "event": "Could Fury-AJ superfight signal new era for boxing?",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "İdman sahəsində böyük rezonans doğuran boks matçı xəbəridir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Ringin əfsanəvi döyüşü gəlir! İdman azartını TamKart-ın taksit imkanları ilə yaşa."
+  },
+  {
+    "timestamp": "2026-12-11T04:39:15",
+    "event": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Futbol azarkeşləri arasında geniş maraq doğuran matç nəticəsidir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Futbol həyəcanı bitmir, xərclədikcə qazanmaq vaxtıdır. TamKart debetlə hər ödənişə keşbek tut!"
+  },
+  {
+    "timestamp": "2026-12-11T04:39:16",
+    "event": "Will Celtic take Europa League chance after another late winner?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Avropa Liqasındakı oyunlar idman ictimaiyyətinin diqqət mərkəzindədir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Son dəqiqə qolları qədər sürətli keşbek! Gündəlik xərclərini TamKart ilə dəyərləndir."
+  },
+  {
+    "timestamp": "2026-12-11T04:39:16",
+    "event": "FromSoftware's Armored Core Prisoner's Vigil Gets 2027 Release Window",
+    "url": "https://www.ign.com/articles/fromsoftwares-armored-core-prisoners-vigil-gets-2027-release-window",
+    "importance_score": 8,
+    "reason": "Gaming və oyun studiyalarının yeni buraxılış elanı böyük maraq doğurur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Yeni oyun epopeyasına hazırlıq başlasın! Konsol və oyunları TamKart-la faizsiz taksitlə al."
+  },
+  {
+    "timestamp": "2026-12-11T04:39:16",
+    "event": "Keanu Reeves Reprises Role as Johnny Silverhand in First Trailer for Cyberpunk: Night City Stories",
+    "url": "https://www.ign.com/articles/keanu-reeves-reprises-role-as-johnny-silverhand-in-first-trailer-for-cyberpunk-night-city-stories",
+    "importance_score": 9,
+    "reason": "Populyar mədəniyyət, məşhur aktyor və böyük oyun franşizası birləşir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Kianu Rivz yenidən kiberməkanda! Ən son texnologiya və oyun yenilikləri TamKart taksitləri ilə əlçatandır."
+  },
+  {
+    "timestamp": "2026-12-11T04:39:17",
+    "event": "Former BioWare VP and Studio General Manager Casey Hudson Acknowledges Save Mass Effect Campaign",
+    "url": "https://www.ign.com/articles/former-bioware-vp-and-studio-general-manager-casey-hudson-acknowledges-save-mass-effect-campaign",
+    "importance_score": 8,
+    "reason": "Oyun sənayesinin tanınmış siması və kütləvi kampaniya geniş müzakirə olunur.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Əfsanəvi oyun layihələri geri qayıdır. Sən də arzularını reallaşdırmaq üçün onlayn nağd kreditlə hərəkətə keç."
+  },
+  {
+    "timestamp": "2026-12-11T04:39:17",
+    "event": "BioWare gets tributes from the presenter and the winner of Best RPG at The Game Awards",
+    "url": "https://www.pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards/",
+    "importance_score": 8,
+    "reason": "The Game Awards mükafatlandırma mərasimi oyun dünyasında əsas hadisədir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "İlin RPG oyunları səhnəni silkələdi. Yeni oyun avadanlıqlarını TamKart taksitləri ilə sifariş et."
+  },
+  {
+    "timestamp": "2026-12-11T04:39:18",
+    "event": "Grand Theft Auto 6 dominates The Game Awards 2026",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+    "importance_score": 10,
+    "reason": "Dünyanın ən böyük oyun hadisəsi və ən çox gözlənilən layihədir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "GTA 6 The Game Awards-ı fəth etdi! Oyun dünyasının bu zirvəsinə TamKart tərəfdaş şəbəkəsində 24 ayadək taksitle hazır ol."
+  },
+  {
+    "timestamp": "2026-12-11T04:39:18",
+    "event": "Resident Evil: Veronica is coming fall 2027",
+    "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+    "importance_score": 8,
+    "reason": "Kult oyun seriyasının yeni buraxılış tarixi gaming ictimaiyyətini həyəcanlandırıb.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Survival-horror əfsanəsi qayıdır. Ən yeni oyun relizləri üçün TamKart-ın güzəşt müddətindən yararlan."
   }
 ]
