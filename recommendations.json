@@ -1564,5 +1564,85 @@
     "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
     "bank_product": "TamKart Kredit / Taksit Kartı",
     "push_message": "Survival-horror əfsanəsi qayıdır. Ən yeni oyun relizləri üçün TamKart-ın güzəşt müddətindən yararlan."
+  },
+  {
+    "timestamp": "2026-12-11T04:41:45",
+    "event": "Why packaging is becoming collectable",
+    "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Dizayn, istehlakçı trendləri və pərakəndə alış-veriş vərdişlərinə dair maraqlı biznes yeniliyidir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Qablaşdırma dizaynları artıq sadəcə qutu deyil, kolleksiya əşyasına çevrilir. Sevimli məhsullarınızı TamKart-la 24 ayadək taksitlə əldə edin."
+  },
+  {
+    "timestamp": "2026-12-11T04:41:45",
+    "event": "AI firms want Australia to change copyright laws - artists are crying foul",
+    "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Süni intellekt və müəllif hüquqları sahəsində qlobal müzakirələrə səbəb olan aktual texnologiya xəbəridir.",
+    "target_segment": "Yığım və əmanət edən müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "Süni intellekt dünyasında qaydalar yenidən yazılır, gələcəyə yatırılan sərmayələr isə dəyər qazanır. Əmanətinizi DigiDeposit-lə onlayn böyüdün."
+  },
+  {
+    "timestamp": "2026-12-11T04:41:45",
+    "event": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+    "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+    "importance_score": 9,
+    "reason": "Gaming sahəsində böyük hadisə zamanı səsləndirilən fikirlər və oyun dünyasının geniş ictimai rezonans doğuran müzakirəsidir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "The Game Awards səhnəsində yaşananlar oyun dünyasını ayağa qaldırdı. Yeni oyun və konsollar üçün TamKart-ın güzəştlərindən yararlanın."
+  },
+  {
+    "timestamp": "2026-12-11T04:41:46",
+    "event": "Fallout season 3 streams in the summer",
+    "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+    "importance_score": 8,
+    "reason": "Məşhur serialın yeni mövsümünün yayım tarixi oyun və əyləncə həvəskarları arasında yüksək maraq doğurur.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Sevilən 'Fallout' serialı yayda ekranlara qayıdır, əyləncə xərcləriniz isə daha sərfəli olur. Gündəlik ödənişlərdə keşbek qazanmağa başlayın."
+  },
+  {
+    "timestamp": "2026-12-11T04:41:46",
+    "event": "The next BioShock is a new shooter called Memento Mori",
+    "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+    "importance_score": 8,
+    "reason": "Populyar oyun franşizasının yeni layihəsi gaming və əyləncə sektorunun ən müzakirə olunan xəbərlərindəndir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "BioShock yaradıcılarının yeni 'Memento Mori' layihəsi oyun dünyasında heyranlıq doğurur. Yeni oyun təcrübələrinə TamKart-la hazır olun."
+  },
+  {
+    "timestamp": "2026-12-11T04:41:47",
+    "event": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
+    "url": "https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Dünyanın ən böyük oyun layihəsi olan GTA 6 ilə bağlı musiqi istehsalı xəbəri qlobal miqyasda böyük maraq doğurur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "GTA 6 üçün yazılan musiqilər bütün əvvəlki albomların həcmindən çoxdur. Bu qlobal həyəcanı TamKart-ın təqdim etdiyi imkanlarla yaşayın."
+  },
+  {
+    "timestamp": "2026-12-11T04:41:47",
+    "event": "Don McLean, singer of American Pie, dies at 81",
+    "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Dünyaca məşhur 'American Pie' mahnısının ifaçısının vəfatı geniş mədəni rezonans və kədər doğuran xəbərdir.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Musiqi tarixinə damğa vuran 'American Pie' əfsanəsi Don McLean-i dərin hüznlə yad edirik. Sənətə və xatirələrə olan hörmətlə."
+  },
+  {
+    "timestamp": "2026-12-11T04:41:47",
+    "event": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+    "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Tanınmış televiziya simasının vəfatı ictimaiyyət tərəfindən sevgi və ehtiramla qarşılanan kədərli hadisədir.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "İllərdir evlərimizə qonaq olan tanınmış aparıcı Eamonn Holmes-un xatirəsini ehtiramla yad edirik. Hər anın dəyərini bilək."
   }
 ]
