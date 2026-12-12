@@ -1744,5 +1744,105 @@
     "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
     "bank_product": "TamKart Kredit / Taksit Kartı",
     "push_message": "Əfsanəvi oyun dünyası yenidən qurulur! Yeni qadcetlər üçün TamKart taksitləri səni gözləyir."
+  },
+  {
+    "timestamp": "2026-12-12T04:29:02",
+    "event": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+    "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+    "importance_score": 9,
+    "reason": "Oyun dünyasında böyük maraq doğuran yeniləmə və pik oyunçu rekordu qeydə alınıb.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Silk Song Steam-i silkələdi, 250 mindən çox oyunçu patch günündə onlayn! Yeni oyun avadanlıqlarını TamKart-la 24 ayadək taksitlə yenilə."
+  },
+  {
+    "timestamp": "2026-12-12T04:29:02",
+    "event": "The 6 biggest no-shows of The Game Awards",
+    "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
+    "importance_score": 8,
+    "reason": "İlin əsas oyun mükafatlandırma tədbirinin müzakirə olunan çatışmazlıqları geniş auditoriyanı əhatə edir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "The Game Awards-da gözlənilənlər gəlmədi, müzakirələr səngimir. Arzuladığın konsolu TamKart-la əldə etmək indi daha sərfəlidir."
+  },
+  {
+    "timestamp": "2026-12-12T04:29:02",
+    "event": "Ryanair reports data breach, affecting half a million passengers",
+    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Milyonlarla sərnişini əhatə edən böyük aviaşirkət məlumat sızması ciddi təhlükəsizlik xəbəridir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Ryanair-də məlumat sızması yarım milyon sərnişinə təsir etdi. Rəqəmsal xərclərini TamKart Debet ilə təhlükəsiz idarə et və keşbek qazan."
+  },
+  {
+    "timestamp": "2026-12-12T04:29:03",
+    "event": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "NVIDIA rəhbəri Jensen Huang ilə bağlı gözlənilməz texnoloji və təhlükəsizlik sualı gündəm yaradıb.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Jensen Huang-ın təhlükəsizlik icazəsi şübhə doğurdu, texnologiya dünyası şokdadır. ABB Prime ilə yüksək səviyyəli fərdi bankçılıq imkanlarını kəşf et."
+  },
+  {
+    "timestamp": "2026-12-12T04:29:03",
+    "event": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Tanınmış simaların və keçmiş siyasətçilərin pasport məlumatlarının sızması böyük rezonans doğurub.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Harry və Meqanın pasport məlumatları sızdı, kibertəhlükəsizlik yenidən gündəmdə. ABB Prime-ın fərdi meneceri ilə aktivlərini maksimum qoru."
+  },
+  {
+    "timestamp": "2026-12-12T04:29:03",
+    "event": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "importance_score": 8,
+    "reason": "Google-un süni intellekt məzmununu izləməsi rəqəmsal ekosistemdə mühüm addımdır.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Google SynthID ilə süni intellekt məzmunlarını izləməyə başlayır. Rəqəmsal gələcəyə investisiya üçün Onlayn Nağd Kredit bir toxunuşla yanındadır."
+  },
+  {
+    "timestamp": "2026-12-12T04:29:03",
+    "event": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+    "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+    "importance_score": 8,
+    "reason": "Yeni nəsil konsollar üçün yaddaş kartı seçimi texnologiya həvəskarları tərəfindən yaxından izlənilir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Switch 2 üçün ən sərfəli microSD Express kartı seçildi. Elektronika alış-verişini TamKart-ın taksit imkanları ilə reallaşdır."
+  },
+  {
+    "timestamp": "2026-12-12T04:29:04",
+    "event": "Matic is making a robot with arms",
+    "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+    "importance_score": 8,
+    "reason": "Robototexnika sahəsində yeni qol mexanizmli robotun hazırlanması yüksək texnoloji maraq kəsb edir.",
+    "target_segment": "Mikro və fərdi sahibkarlar",
+    "bank_product": "ABB Biz — VÖEN ilə Onlayn Mikro Kredit",
+    "push_message": "Matic qollu robot istehsalına başladı, texnologiya sərhəd tanımır. Biznesini avtomatlaşdırmaq üçün ABB Biz mikro krediti ilə addım at."
+  },
+  {
+    "timestamp": "2026-12-12T04:29:04",
+    "event": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+    "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Kult mahnının gizli mənaları musiqisevərlər arasında hər zaman populyar mövzudur.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "American Pie mahnısının arxasındakı sirr açılır. Musiqi dinləyərkən belə TamKart Debet ilə gündəlik xərclərindən keşbek qazan."
+  },
+  {
+    "timestamp": "2026-12-12T04:29:04",
+    "event": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
+    "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "GTA 6-nın oyun mükafatlarında triumfu və Lady Gaga-nın sürpriz çıxışı qlobal miqyasda ilin hadisəsidir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "GTA 6 Game Awards-ı dağıtdı, Lady Gaga səhnəni alovlandırdı! Oyun dünyasının bu böyük coşqusuna TamKart-ın təklifləri ilə qoşul."
   }
 ]
