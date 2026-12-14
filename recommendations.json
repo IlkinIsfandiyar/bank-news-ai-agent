@@ -2084,5 +2084,65 @@
     "target_segment": "Yığım və əmanət edən müştərilər",
     "bank_product": "DigiDeposit",
     "push_message": "Böyük ulduzların sürpriz layihələri kimi, sənin də gözlənilməz yığımların gələcəyinə böyük dəyər qata bilər. DigiDeposit ilə onlayn əmanətə başla."
+  },
+  {
+    "timestamp": "2026-12-14T02:38:27",
+    "event": "Justice made more music for GTA VI than the rest of their albums combined",
+    "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+    "importance_score": 8,
+    "reason": "Oyun dünyası və musiqi sahəsində böyük maraq doğuran məşhur qrupun layihəsi.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Justice qrupunun GTA VI üçün yazdığı musiqilər sərhədləri aşır. Sevimli oyun və texnologiya yenilikləri TamKart-la indi daha sərfəlidir."
+  },
+  {
+    "timestamp": "2026-12-14T02:38:27",
+    "event": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+    "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+    "importance_score": 8,
+    "reason": "Populyar konsollar və bayram endirimləri istehlakçıların yüksək marağındadır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Switch 2 Sports Resort dəsti bayram endirimi ilə sərfəli qiymətədir. Alış-verişlərində TamKart taksit imkanlarını dəyərləndir."
+  },
+  {
+    "timestamp": "2026-12-14T02:38:27",
+    "event": "My favorite albums of 2026",
+    "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+    "importance_score": 7,
+    "reason": "Musiqi sahəsində ilin ən yaxşı albomları geniş kütlənin diqqətini çəkir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "İlin ən yaxşı musiqi albomları həyatımıza rəng qatır. Onlayn musiqi platforması xərclərində faydalı keşbek qazan."
+  },
+  {
+    "timestamp": "2026-12-14T02:38:28",
+    "event": "Lacey Turner quit Strictly with suspected broken rib",
+    "url": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Məşhur televiziya layihəsi və aktrisanın səhhəti geniş ictimai maraq doğurur.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Lacey Turner-in şousu tərk etməsi izləyiciləri üzdü. Gündəlik xərclərini edərkən TamKart-ın üstünlüklərindən yararlan."
+  },
+  {
+    "timestamp": "2026-12-14T02:38:28",
+    "event": "TV actor Lee Majors dies aged 87",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Tanınmış aktyor Lee Majors-un vəfatı ictimaiyyətdə geniş rezonans doğuran xatirə hadisəsidir.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Kino tarixinin unudulmaz siması Lee Majors-un xatirəsini ehtiramla yad edirik. Həyatın hər anında xüsusi yanaşma yanınızdadır."
+  },
+  {
+    "timestamp": "2026-12-14T02:38:28",
+    "event": "İngiltərədə ilin ən yaxşı idmançısı bəlli oldu",
+    "url": "https://az.trend.az/azerbaijan/sports/4257194.html",
+    "importance_score": 8,
+    "reason": "İdman sahəsində ilin ən yaxşısının seçilməsi cəmiyyətin böyük marağına səbəb olur.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "İngiltərədə ilin idmançısı adına layiq görülən çempionu təbrik edirik. İdman həyəcanını TamKart keşbekləri ilə yaşayın."
   }
 ]
