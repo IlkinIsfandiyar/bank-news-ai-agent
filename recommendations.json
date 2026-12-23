@@ -3084,5 +3084,105 @@
     "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
     "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
     "push_message": "Bazar çağırışlarına baxmayaraq qısa zamanda milyonluq satış uğuru qazanmaq hər biznesin arzusudur. Onlayn satışlarında sürətli ekvayrinq həlləri ilə irəlidə ol."
+  },
+  {
+    "timestamp": "2026-12-23T18:07:14",
+    "event": "Who is in Ballon d'Or contention at halfway point?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "İdman mövzusu və nüfuzlu 'Ballon d'Or' mükafatı futbol azarkeşləri arasında yüksək maraq doğurur.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Qızıl top uğrunda mübarizə qızışır! Sevimli oyunçunu dəstəkləyərkən TamKart-la xərclərinə keşbek qazan."
+  },
+  {
+    "timestamp": "2026-12-23T18:07:14",
+    "event": "Firefighter & guide-dog raiser Soutar battles through",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "İnsan və heyvan münasibətlərini əhatə edən ilhamverici və emosional hekayədir.",
+    "target_segment": "Yığım və əmanət edən müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "Həyatın çətinliklərinə baxmayaraq irəliyə addımlamaq ilhamvericidir. Gələcəyin üçün kiçik bir addımla əmanətə başla."
+  },
+  {
+    "timestamp": "2026-12-23T18:07:14",
+    "event": "Doumbe charges Paul at chaotic weigh-in",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Döyüş idman növləri və maraqlı hadisələr gənc auditoriyanın diqqətini çəkir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Ringdə həyəcan zirvədədir, bəs sənin alış-veriş həyəcanın necədir? TamKart-la ehtiyaclarını hissə-hissə al."
+  },
+  {
+    "timestamp": "2026-12-23T18:07:15",
+    "event": "NBA Power Rankings: The holiday wish list for each of the 30 teams",
+    "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+    "importance_score": 8,
+    "reason": "NBA oyunları və komanda reytinqləri basketbol azarkeşləri tərəfindən yaxından izlənilir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "NBA-da həyəcan bitmir, bayram istəkləri isə sıradadır. Gündəlik xərclərində qazandıqca bayram əhvalın yüksəlsin."
+  },
+  {
+    "timestamp": "2026-12-23T18:07:15",
+    "event": "'We don't get handouts like that': Why Philly's embrace of LeBron differs from L.A.'s",
+    "url": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
+    "importance_score": 7,
+    "reason": "Basketbol ulduzu LeBron James ətrafındakı müzakirələr idman azarkeşləri üçün maraqlıdır.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Əfsanələrin yolu hər yerdə fərqlidir. ABB Prime ilə sən də hər zaman fərqli üstünlüklərdən yararlan."
+  },
+  {
+    "timestamp": "2026-12-23T18:07:15",
+    "event": "Hoosiers star receiver Becker taking next step, entering NFL draft",
+    "url": "https://www.espn.com/college-football/story/_/id/50867620/indiana-receiver-charlie-becker-enter-2027-nfl-draft",
+    "importance_score": 8,
+    "reason": "Tələbə idmançının karyerasında böyük addım ataraq NFL draftına qatılması böyük maraq doğurur.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Karyeranda növbəti böyük addımı atmağın vaxtıdır. Təhsil və ya şəxsi planların üçün nağd kredit yanındadır."
+  },
+  {
+    "timestamp": "2026-12-23T18:07:16",
+    "event": "Path of Exile 2 Patch Notes Published Early and Immediately Pulled, but It Seems Like They Fix One of the Game's Most Annoying Bugs",
+    "url": "https://www.ign.com/articles/path-of-exile-2-patch-notes-published-early-and-immediately-pulled-but-it-seems-like-they-fix-one-of-the-games-most-annoying-bugs",
+    "importance_score": 9,
+    "reason": "Populyar oyun dünyasındakı yeniliklər və səhvlərin aradan qaldırılması gamerlərin diqqət mərkəzindədir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Path of Exile 2 yenilikləri səni də həyəcanlandırırsa, oyun ləvazimatlarını TamKart-la faizsiz taksitlə yenilə."
+  },
+  {
+    "timestamp": "2026-12-23T18:07:16",
+    "event": "Star Wars: Knights of the Old Republic Remake Dev Would 'Love To' Make Its Own Mass Effect Game",
+    "url": "https://www.ign.com/articles/new-mass-effect-game-saber-interactive",
+    "importance_score": 9,
+    "reason": "Tanınmış oyun studiyalarının layihələri və gələcək planları oyun sənayesində geniş əks-səda doğurur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Sevdiyin oyun kainatları genişlənir. Elektronika və oyun ehtiyaclarını TamKart-la rahatlıqla əldə et."
+  },
+  {
+    "timestamp": "2026-12-23T18:07:16",
+    "event": "Tom Holland's Spider-Man Will Reportedly Return in Avengers: Secret Wars",
+    "url": "https://www.ign.com/articles/tom-hollands-spider-man-will-reportedly-return-in-avengers-secret-wars",
+    "importance_score": 9,
+    "reason": "Kinematoqrafiya dünyasının məşhur qəhrəmanı və Marvel filmləri geniş kütlənin maraq dairəsindədir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Hörmətli Hölland yenidən səhnəyə qayıdır! Kino və əyləncə xərclərindən keşbek qazanmağın tam zamanıdır."
+  },
+  {
+    "timestamp": "2026-12-23T18:07:16",
+    "event": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
+    "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+    "importance_score": 9,
+    "reason": "Süni intellekt və texnologiya sahəsindəki son yeniliklər texnologiya həvəskarları tərəfindən izlənilir.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Texnologiya sürətlə inkişaf edir, biznesin də bu sürətə uyğunlaşmalıdır. Onlayn ödənişləri rahat idarə et."
   }
 ]
