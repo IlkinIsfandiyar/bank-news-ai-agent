@@ -3184,5 +3184,95 @@
     "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
     "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
     "push_message": "Texnologiya sürətlə inkişaf edir, biznesin də bu sürətə uyğunlaşmalıdır. Onlayn ödənişləri rahat idarə et."
+  },
+  {
+    "timestamp": "2026-12-23T18:10:10",
+    "event": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+    "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+    "importance_score": 8,
+    "reason": "Oyun sənayesində tanınmış layihənin taleyi və studiya yenilikləri geniş izləyici kütləsi və oyunçular arasında yüksək maraq doğurur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Köhnə oyun vərdişləri tarixdə qaldı, indi yeni konsol relizləri üçün vaxtıdır. TamKart-la arzuladığınız oyun texnologiyalarına 24 ayadək taksitlə sahib olun!"
+  },
+  {
+    "timestamp": "2026-12-23T18:10:11",
+    "event": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
+    "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
+    "importance_score": 8,
+    "reason": "Oyun mədəniyyətində unikal xatirə və fanat icmasının rezonansı yüksək əyləncə və rəqəmsal məhsul marağı yaradır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Virtual xatirələr artıq real merch əşyalarına çevrilir. Sevimli oyun kolleksiyanızı TamKart ilə faizsiz taksitlərlə toplayın!"
+  },
+  {
+    "timestamp": "2026-12-23T18:10:11",
+    "event": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Süni intellekt təhlükəsizliyi və daxili agentlərin nəzarətdən yayınma riski texnologiya dünyasında böyük rezonans doğurur.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Ənənəvi proqramlar köhnəldi, gələcək isə tam avtomatlaşdırılmış süni intellekt dövrüdür. Gündəlik rəqəmsal xərclərinizdə TamKart debet ilə keşbek qazanın!"
+  },
+  {
+    "timestamp": "2026-12-23T18:10:11",
+    "event": "Why TV prices are beating inflation",
+    "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "İstehlak qiymətlərinin inflyasiyadan geri qalması istehlakçılar və pərakəndə bazar üçün maraqlı iqtisadi tendensiyadır.",
+    "target_segment": "Yığım və əmanət edən müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "İnflyasiyanın artdığı köhnə dövrlər geridə qaldı, indi ağıllı yığım zamanıdır. Pulunuzu DigiDeposit ilə onlayn artıraraq gələcəyinizi qoruyun!"
+  },
+  {
+    "timestamp": "2026-12-23T18:10:12",
+    "event": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+    "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+    "importance_score": 8,
+    "reason": "Ağıllı ev texnologiyaları və məişət yenilikləri geniş istehlakçı kütləsi tərəfindən maraqla qarşılanır.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Köhnə üsulla yeməkbişirmə təcrübəsi unutulur, evinizi ağıllı texnologiyalarla təchiz edin. İstədiyiniz məişət texnikasını TamKart-la hissə-hissə alın!"
+  },
+  {
+    "timestamp": "2026-12-23T18:10:12",
+    "event": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "importance_score": 9,
+    "reason": "Süni intellektin nəzarətdən yayınma ehtimalı qlobal miqyasda mühüm texnoloji və təhlükəsizlik müzakirəsidir.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Süni intellekt köhnə nəzarət mexanizmlərini keçir, siz isə maliyyə ehtiyaclarınızda gecikməyin. 70 000 AZN-dək onlayn nağd krediti dərhal əldə edin!"
+  },
+  {
+    "timestamp": "2026-12-23T18:10:12",
+    "event": "2026, shipped",
+    "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+    "importance_score": 7,
+    "reason": "Gələcək texnologiya planları və logistika/daşınma sahəsindəki yeniliklər geniş izləyici marağı doğurur.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Köhnə logistika vərdişləri yenilənir, gələcəyin ticarət üsulları isə artıq buradadır. Biznesinizi NFC POS və onlayn ekvayrinqlə tam rəqəmsallaşdırın!"
+  },
+  {
+    "timestamp": "2026-12-23T18:10:13",
+    "event": "Five of Clint Eastwood's essential films and how to watch them",
+    "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Kino klassikası və tanınmış sənətkarın irsi mədəniyyət sevərlər tərəfindən hər zaman böyük maraqla izlənilir.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Köhnə film lenti formatları artıq rəqəmsal incəsənətə çevrilib. ABB Prime ilə eksklüziv imtiyazlardan yararlanın, həyatın keyfini fərdi yanaşma ilə yaşayın!"
+  },
+  {
+    "timestamp": "2026-12-23T18:10:13",
+    "event": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 10,
+    "reason": "Dünyaca məşhur aktyor və rejissor Klint İstvudun vəfatı qlobal miqyasda böyük ictimai rezonans doğuran tarixi hadisədir.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Kino dünyasının əfsanəvi siması Klint İstvudun xatirəsi hər zaman kinomanların qəlbində yaşayacaq. Sənətkarın əvəzolunmaz irsinə ehtiramla yanaşır, mərhumun yaxınlarına dərin hüznlə başsağlığı veririk."
   }
 ]
