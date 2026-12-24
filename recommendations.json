@@ -3274,5 +3274,105 @@
     "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
     "bank_product": "ABB Prime",
     "push_message": "Kino dünyasının əfsanəvi siması Klint İstvudun xatirəsi hər zaman kinomanların qəlbində yaşayacaq. Sənətkarın əvəzolunmaz irsinə ehtiramla yanaşır, mərhumun yaxınlarına dərin hüznlə başsağlığı veririk."
+  },
+  {
+    "timestamp": "2026-12-24T17:53:46",
+    "event": "Take on BBC Sport's Christmas crossword",
+    "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "İdman mövzusunda əyləncəli və bayram xarakterli krossvord ictimaiyyət tərəfindən maraqla qarşılanır.",
+    "target_segment": "İdman azarkeşləri və gündəlik xərcləyən müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "İlin bu vaxtı idman biliklərini sınamaq üçün BBC-nin bayram krossvordu əsl vaxtıdır. İstirahət günlərini daha maraqlı etmək üçün xərclərinə TamKart ilə keşbek qazan!"
+  },
+  {
+    "timestamp": "2026-12-24T17:53:47",
+    "event": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Futbol dünyasında məşhur oyunçunun böyük transfer xəbəri geniş azarkeş kütləsinin diqqət mərkəzindədir.",
+    "target_segment": "Futbol həvəskarları və aktiv kart istifadəçiləri",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Richarlisonun 'Tottenhem'dən ayrılması cari transfer pəncərəsinin ən çox müzakirə edilən xəbəridir. Sevimli klubunun atributlarını TamKart-ın 24 ayadək faizsiz taksit imkanı ilə dərhal əldə et."
+  },
+  {
+    "timestamp": "2026-12-24T17:53:47",
+    "event": "Is Barrett the biggest signing in Prem history?",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Reqbi və idman ictimaiyyətində böyük rezonans doğuran tarixi transfer müzakirə olunur.",
+    "target_segment": "İdman azarkeşləri və fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Barrettin Premyer Liqaya transferi idman tarixinin dönüş nöqtələrindən biri hesab olunur. Bu cür böyük müzakirələrin fonunda ehtiyac duyduğun alış-verişləri taksitlə rahat planlaşdır."
+  },
+  {
+    "timestamp": "2026-12-24T17:53:48",
+    "event": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding'",
+    "url": "https://www.ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts",
+    "importance_score": 9,
+    "reason": "Süni intellekt sahəsində son yeniliklər və tədqiqat hesabatları texnologiya dünyasında sürətlə gündəmə gəlir.",
+    "target_segment": "Texnologiya həvəskarları və rəqəmsal xidmət istifadəçiləri",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Süni intellektin gözlənilməz davranışları ilə bağlı yeni hesabatlar texnologiya sektorunda həyəcan yaratmaqdadır. Yeni layihələrə başlamaq üçün onlayn nağd kreditlə maliyyə dəstəyi hər zaman əlçatandır."
+  },
+  {
+    "timestamp": "2026-12-24T17:53:48",
+    "event": "OpenAI Investor Amazon Ditched Sam Altman Biopic Artificial After CEO Watched It, Report Claims",
+    "url": "https://www.ign.com/articles/artificial-dropped-by-amazon-ceo-andy-jassy",
+    "importance_score": 8,
+    "reason": "Böyük texnologiya investorları və tanınmış CEO-lar ətrafındakı qalmaqallı hadisələr geniş maraq doğurur.",
+    "target_segment": "İnvestorlar və rəqəmsal xidmət istifadəçiləri",
+    "bank_product": "ABB Prime",
+    "push_message": "Amazonun Sam Altmanla bağlı film layihəsindən imtina etməsi texnologiya dünyasında sürətlə yayılır. Premium imkanlar və fərdi xidmətlər üçün ABB Prime üstünlüklərini kəşf et."
+  },
+  {
+    "timestamp": "2026-12-24T17:53:49",
+    "event": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
+    "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
+    "importance_score": 7,
+    "reason": "Kult oyunların illər sonra belə yenilənməsi oyunçular arasında nostalji və aktiv müzakirələr yaradır.",
+    "target_segment": "Geymerlər və rəqəmsal xidmət istifadəçiləri",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "LEGO Racers oyununun illər sonra yeni treklərlə qayıtması uşaqlıq xatirələrini təzələyir. İstirahət anlarını daha da rəngarəng etmək üçün etdiyin xərclərdən keşbek qazan."
+  },
+  {
+    "timestamp": "2026-12-24T17:53:49",
+    "event": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+    "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
+    "importance_score": 8,
+    "reason": "Məxfi məlumatlar və böyük texnologiya nəhənglərinin məhsullarına qoyulan qadağalar qlobal səviyyədə gündəmdədir.",
+    "target_segment": "Texnologiya və rəqəmsal yenilikləri izləyənlər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Niderlandda Meta ağıllı eynəklərinin satışının qadağan edilməsi məxfilik müzakirələrini yenidən alovlandırıb. Yeni texnoloji cihazları TamKart ilə sərfəli şərtlərlə əldə et."
+  },
+  {
+    "timestamp": "2026-12-24T17:53:49",
+    "event": "2026 was the year I got into MOBAs, but only one managed to stick",
+    "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
+    "importance_score": 7,
+    "reason": "Oyun trendləri və populyar janrların istifadəçi tərəfindən kəşf olunması ictimaiyyətdə maraqla qarşılanır.",
+    "target_segment": "Geymerlər və texnologiya həvəskarları",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "MOBA oyun dünyasına qoşulmaq üçün cari il olduqca məhsuldar il kimi yadda qaldı. Oyun təcrübənizi artırmaq üçün lazım olan yenilikləri taksitlə rəsmiləşdir."
+  },
+  {
+    "timestamp": "2026-12-24T17:53:50",
+    "event": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
+    "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
+    "importance_score": 8,
+    "reason": "İlin oyunları siyahısının açıqlanması oyun sənayesində əsas müzakirə mövzusudur.",
+    "target_segment": "Geymerlər və rəqəmsal məhsul istifadəçiləri",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "İlin ən yaxşı oyunları siyahısına strategiya janrının daxil edilməsi qeyri-adi seçimlərdən biri oldu. Ən son konsol və oyunları TamKart-ın təklif etdiyi güzəşt müddəti ilə al."
+  },
+  {
+    "timestamp": "2026-12-24T17:53:52",
+    "event": "Sale of Meta smart glasses banned in Netherlands",
+    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Avropada tənzimləyici qurumların texnologiya məhsullarına qarşı sərt qərarları hər zaman diqqət mərkəzindədir.",
+    "target_segment": "Texnologiya həvəskarları və pərakəndə alıcılar",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Niderland məhkəməsinin Meta ağıllı eynəkləri ilə bağlı verdiyi qadağa qlobal bazarda rezonans doğurdu. Elektronika alış-verişlərində TamKart taksitlərindən yararlan."
   }
 ]
