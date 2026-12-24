@@ -3374,5 +3374,95 @@
     "target_segment": "Texnologiya həvəskarları və pərakəndə alıcılar",
     "bank_product": "TamKart Kredit / Taksit Kartı",
     "push_message": "Niderland məhkəməsinin Meta ağıllı eynəkləri ilə bağlı verdiyi qadağa qlobal bazarda rezonans doğurdu. Elektronika alış-verişlərində TamKart taksitlərindən yararlan."
+  },
+  {
+    "timestamp": "2026-12-24T17:54:44",
+    "event": "Cowboys' Lamb vents about NFL fines: 'If you don't want me here just say dat'",
+    "url": "https://www.espn.com/nfl/story/_/id/50873723/cowboys-ceedee-lamb-upset-fined-well-200k",
+    "importance_score": 8,
+    "reason": "NFL və idman ulduzlarının müzakirə olunan cərimələri idman azarkeşləri arasında yüksək rezonans doğurur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "CeeDee Lamb-in etirazı idman gündəmini silkələdi, bəs sizin alış-veriş planlarınız necədir? TamKart ilə istədiyinizi hissə-hissə alın."
+  },
+  {
+    "timestamp": "2026-12-24T17:54:45",
+    "event": "Curry's flurry falls short as star still bothered by 'mysterious' injury in loss",
+    "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+    "importance_score": 8,
+    "reason": "NBA ulduzu Stephen Curry və basketbol matçları idman ictimaiyyətinin diqqət mərkəzindədir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Curry yenə meydanda fırtına qopardı, siz də xərclərinizə nəzarəti ələ alırsınız? TamKart partnyorlarında 24 ayadək taksit imkanını qaçırmayın."
+  },
+  {
+    "timestamp": "2026-12-24T17:54:45",
+    "event": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Elon Musk, SpaceX və qlobal texnologiya/peyk yenilikləri hər zaman yüksək maraq doğurur.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Musk texnologiya dünyasında yenidən sərhədləri aşır, bəs sizin maliyyə planlarınız hazırdımı? 70 000 AZN-dək onlayn krediti dərhal əldə edin."
+  },
+  {
+    "timestamp": "2026-12-24T17:54:45",
+    "event": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+    "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+    "importance_score": 8,
+    "reason": "Ağıllı ev texnologiyaları və endirimlər istehlakçıların texnoloji maraq dairəsindədir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Ağıllı termostatlarda 25% endirimi gördünüzmü? Gündəlik xərclərinizi TamKart ilə ödəyin, həm qazanın, həm də keşbek yığın."
+  },
+  {
+    "timestamp": "2026-12-24T17:54:46",
+    "event": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "importance_score": 7,
+    "reason": "Süni intellekt və böyük texnoloji şirkətlərin daxili strategiyaları aktual müzakirə mövzusudur.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Süni intellekt dünyanı dəyişir, bəs sizin layihələriniz üçün büdcə lazımdırmı? Zaminsiz onlayn kreditə indi müraciət edin."
+  },
+  {
+    "timestamp": "2026-12-24T17:54:46",
+    "event": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+    "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+    "importance_score": 7,
+    "reason": "Rəqəmsal hədiyyələr və bayram alış-verişi mövsümi olaraq istehlakçıların diqqətini çəkir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Rəqəmsal hədiyyələrlə sevdiklərinizi sevindirməyə hazırsınızmı? TamKart ilə alış-verişlərinizi sərfəli taksitlərlə bölün."
+  },
+  {
+    "timestamp": "2026-12-24T17:54:46",
+    "event": "Irish stars commemorate Glen Hansard in Christmas Eve busk",
+    "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Məşhur artistlərin xatirəsinə həsr olunan ənənəvi musiqi tədbirləri böyük ictimai rəğbət görür.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Glen Hansard-ın unudulmaz xatirəsi musiqisevərləri birləşdirir; həyatın gözəl anları üçün isə ABB Prime xidmətləri yanınızdadır."
+  },
+  {
+    "timestamp": "2026-12-24T17:54:47",
+    "event": "How a small audio drama studio is landing big names",
+    "url": "https://www.bbc.co.uk/news/articles/cmlydqkk7gdko?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Audio media, podkastlar və kiçik studiyaların uğur hekayələri yaradıcı sənaye sektorunda maraqla qarşılanır.",
+    "target_segment": "Mikro və fərdi sahibkarlar",
+    "bank_product": "ABB Biz — VÖEN ilə Onlayn Mikro Kredit",
+    "push_message": "Kiçik audio studiyası necə böyük adları cəlb edir? Öz biznesinizi böyütmək üçün 0% komissiyalı onlayn mikro kreditdən yararlanın."
+  },
+  {
+    "timestamp": "2026-12-24T17:54:47",
+    "event": "'I feel like an alien' says Zoella as she returns to YouTube",
+    "url": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Tanınmış YouTube simalarının həyatı və platformaya qayıdışı rəqəmsal izləyici kütləsi tərəfindən yaxından izlənilir.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Zoella yenidən ekranlardadır, bəs rəqəmsal kartınız cibinizdədirmi? Gündəlik ödənişlərdə qazanmaq üçün TamKart seçin."
   }
 ]
