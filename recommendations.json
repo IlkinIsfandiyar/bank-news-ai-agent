@@ -3464,5 +3464,95 @@
     "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
     "bank_product": "TamKart Debet və Faydalı Keşbek",
     "push_message": "Zoella yenidən ekranlardadır, bəs rəqəmsal kartınız cibinizdədirmi? Gündəlik ödənişlərdə qazanmaq üçün TamKart seçin."
+  },
+  {
+    "timestamp": "2026-12-25T17:54:27",
+    "event": "66 goals in 10 games - the most remarkable day in English football history?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "İdman mövzusunda yüksək rezonanslı və diqqətçəkən nəticə.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Bir gündə 66 qol! Futbol həyəcanını TamKart-ın qazandıran imkanları ilə yaşa."
+  },
+  {
+    "timestamp": "2026-12-25T17:54:27",
+    "event": "The 26 best sports photos of 2026 - and the stories behind them",
+    "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "İdman və vizual incəsənət sahəsində populyar mövzu.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "İlin ən yaxşı idman kadrları və hekayələri. ABB Prime ilə hər anı dəyərləndir."
+  },
+  {
+    "timestamp": "2026-12-25T17:54:28",
+    "event": "HBO's Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon",
+    "url": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
+    "importance_score": 7,
+    "reason": "Populyar mədəniyyət və kino sənayesi xəbəri.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Sevimli serialların kulis arxası maraqlıdır? TamKart ilə istədiyini dərhal əldə et."
+  },
+  {
+    "timestamp": "2026-12-25T17:54:28",
+    "event": "Harry Potter HBO Premiere Adds a Non-Canon Scene, Director Explains Why",
+    "url": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
+    "importance_score": 7,
+    "reason": "Kino və əyləncə dünyasında geniş müzakirə olunan yenilik.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Yeni 'Harry Potter' səhnələri ekranlardadır. Əyləncə alış-verişini TamKart taksitləri ilə planla."
+  },
+  {
+    "timestamp": "2026-12-25T17:54:29",
+    "event": "The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery",
+    "url": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
+    "importance_score": 8,
+    "reason": "Qlobal kino və oyun/əyləncə sənayesinin əsas müzakirə mövzularından biri.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Superqəhrəmanların taleyi müəmmalıdır, sənin büdcən isə nəzarətdə! Nağd kredit onlayn əlçatandır."
+  },
+  {
+    "timestamp": "2026-12-25T17:54:29",
+    "event": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
+    "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+    "importance_score": 8,
+    "reason": "Oyun və gaming sektoru üzrə geniş oxucu kütləsi olan mövzu.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "İlin ən maraqlı co-op oyunu buradadır. Yeni oyun avadanlıqlarını TamKart ilə hissə-hissə al."
+  },
+  {
+    "timestamp": "2026-12-25T17:54:29",
+    "event": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+    "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+    "importance_score": 8,
+    "reason": "Texnologiya və rəqəmsal həllərə maraq göstərən auditoriya üçün aktual.",
+    "target_segment": "Mikro və fərdi sahibkarlar",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Docker və serverlər dünyasına dalmaq vaxtıdır. Biznes xərclərini Bizkart ilə rahat idarə et."
+  },
+  {
+    "timestamp": "2026-12-25T17:54:30",
+    "event": "In 2026 AI reached its no ethical consumption under capitalism moment",
+    "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+    "importance_score": 8,
+    "reason": "Süni intellekt və texnologiya trendləri üzrə qlobal müzakirə.",
+    "target_segment": "Yığım və əmanət edən müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "Süni intellekt dövründə texnoloji yeniliklərə uyğunlaş. Gələcəyini DigiDeposit ilə qoru."
+  },
+  {
+    "timestamp": "2026-12-25T17:54:30",
+    "event": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+    "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+    "importance_score": 7,
+    "reason": "İstehlak, qida və trend biznes yenilikləri.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Qastronomiya yenilikləri diqqət çəkir. Gündəlik xərclərindən Faydalı Keşbek qazanmağı unutma."
   }
 ]
