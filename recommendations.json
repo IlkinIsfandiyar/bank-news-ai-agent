@@ -3554,5 +3554,65 @@
     "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
     "bank_product": "TamKart Debet və Faydalı Keşbek",
     "push_message": "Qastronomiya yenilikləri diqqət çəkir. Gündəlik xərclərindən Faydalı Keşbek qazanmağı unutma."
+  },
+  {
+    "timestamp": "2026-12-25T17:55:08",
+    "event": "Jensen Huang and the dark side of the founder myth",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "importance_score": 8,
+    "reason": "Texnologiya və süni intellekt liderlərinin həyatı və liderlik mifləri ictimaiyyətdə yüksək maraq doğurur.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Texnologiya dünyasının arxasında duran gerçəkləri kəşf etməyin vaxtıdır. Gələcəyi formalaşdıran yeniliklərə ABB Prime ilə bir addım öndə hazır olun."
+  },
+  {
+    "timestamp": "2026-12-25T17:55:08",
+    "event": "Volkswagen is the canary in China’s automotive coal mine",
+    "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+    "importance_score": 7,
+    "reason": "Avtomobil sənayesindəki qlobal dəyişikliklər və Çin bazarının təsiri biznes sahəsində geniş müzakirə olunur.",
+    "target_segment": "Mikro və fərdi sahibkarlar",
+    "bank_product": "Akkreditiv, İnkasso və Faktoring",
+    "push_message": "Qlobal avtomobil bazarındakı dəyişikliklər ticarət strategiyanıza necə təsir edir? İdxal və ixrac əməliyyatlarınızda etibarlı tərəfdaşınız yanınızdadır."
+  },
+  {
+    "timestamp": "2026-12-25T17:55:09",
+    "event": "Wham's Last Christmas makes history as the 75th Christmas number one",
+    "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Musiqi mədəniyyətində mühüm tarixi hadisə və geniş ictimai rezonans doğuran məşhur bayram mahnısı.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "İlin bu sevimli mahnısı yenə tariximizə yazıldı. Bayram alış-verişlərinizi daha da dadlı və qazanc dolu etməyin əsl zamanıdır."
+  },
+  {
+    "timestamp": "2026-12-25T17:55:09",
+    "event": "Harry Potter fans and critics give their verdicts on new TV show",
+    "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Populyar mədəniyyət və seriallar milyonlarla izləyicinin diqqət mərkəzindədir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Sehrli hekayələr hər zaman həyatımızdadır. Sevimli yenilikləri izləmək və arzularınızı gerçəkləşdirmək üçün taksit imkanları yanınızdadır."
+  },
+  {
+    "timestamp": "2026-12-25T17:55:10",
+    "event": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
+    "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Musiqiçilərin ənənəvi xatirə tədbiri və emosional musiqi performansı böyük ictimai rəğbət qazanır.",
+    "target_segment": "Yığım və əmanət edən müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "Qəlbləri oxşayan xatirə musiqiləri bayram günlərinə xüsusi istiqlal qatır. Gələcəyiniz üçün etdiyiniz yığımlar da həyatınıza belə rahatlıq gətirsin."
+  },
+  {
+    "timestamp": "2026-12-25T17:55:10",
+    "event": "Ştutqartda azərbaycanlılar üçün səyyar konsulluq xidməti göstərilib (FOTO)",
+    "url": "https://az.trend.az/azerbaijan/society/4261710.html",
+    "importance_score": 7,
+    "reason": "Xaricdə yaşayan azərbaycanlılar üçün təşkil olunan dövlət xidmətləri və cəmiyyət həyatı.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Harada olmağınızdan asılı olmayaraq, doğma dəyərlər həmişə bizimlədir. Ehtiyac duyduğunuz rahatlıq isə rəqəmsal xidmətlərimizlə hər zaman əlçatandır."
   }
 ]
