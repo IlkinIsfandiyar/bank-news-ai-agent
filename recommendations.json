@@ -3704,5 +3704,15 @@
     "target_segment": "Yığım və əmanət edən müştərilər",
     "bank_product": "DigiDeposit",
     "push_message": "Harry Potter serialı ilk gündəcə 2.7 milyon baxış topladı. Gələcəyin sehirli yığımları üçün isə DigiDeposit-ə etibar et."
+  },
+  {
+    "timestamp": "2026-12-26T16:57:48",
+    "event": "Çin Yer səthinin müşahidəsi üçün altı peyki kosmosa göndərib",
+    "url": "https://az.trend.az/azerbaijan/society/4261936.html",
+    "importance_score": 8,
+    "reason": "Kosmik texnologiyalar və innovasiya sahəsində mühüm yenilikdir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Əvvəllər kosmik texnologiyalar əlçatmaz görünürdü, indi isə TamKart Kredit ilə istənilən modern cihazı evə gətirmək sadələşib."
   }
 ]
