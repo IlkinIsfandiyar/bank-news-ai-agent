@@ -3804,5 +3804,105 @@
     "target_segment": "Musiqisevərlər və gənc fərdi müştərilər",
     "bank_product": "TamKart Debet və Faydalı Keşbek",
     "push_message": "Musiqi dünyasını yenidən fəth edən deluxe albomlar indi hər kəsin pleylistindədir. Rəqəmsal abunəlik və gündəlik ödənişlərinizdə keşbekdən faydalanın."
+  },
+  {
+    "timestamp": "2026-12-28T21:39:47",
+    "event": "Stokesian Sonny shows he can handle the heat",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "İdman sahəsində maraqlı və dinamik performans yeniliyi.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "İdman həyəcanı qızışır. Ən yenilikçi alış-verişlər üçün TamKart səninlədir!"
+  },
+  {
+    "timestamp": "2026-12-28T21:39:47",
+    "event": "Horner in the running to be Ferrari team boss",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Formula 1 və böyük idman rəhbərliyi ilə bağlı əsas xəbər.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Böyük dəyişikliklər qapıdadır. Gündəlik xərclərində keşbek qazanmağa tələs!"
+  },
+  {
+    "timestamp": "2026-12-28T21:39:47",
+    "event": "Everton owners at heart of crisis - but Moyes must also take blame",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Futbol klublarında idarəetmə böhranı və müzakirələr.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Gözlənilməz dönəmlərdə maliyyə dəstəyi vacibdir. Nağd kredit onlayn əlçatandır."
+  },
+  {
+    "timestamp": "2026-12-28T21:39:48",
+    "event": "Dexter Actor Michael C. Hall Says Season 4 Finale Would've Been a Perfect Ending for the Series",
+    "url": "https://www.ign.com/articles/dexter-actor-michael-c-hall-says-season-4-finale-wouldve-been-a-perfect-ending-for-the-series",
+    "importance_score": 8,
+    "reason": "Populyar serial və aktyor haqqında geniş ictimai maraq doğuran mövzu.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Kult seriallar unudulmur. Premium tərzini ABB Prime ilə tamamla."
+  },
+  {
+    "timestamp": "2026-12-28T21:39:48",
+    "event": "PlayStation Privacy Policy Update Allows Sony to Develop and Train AI With Users' Personal Information",
+    "url": "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
+    "importance_score": 9,
+    "reason": "Texnologiya, məxfilik siyasəti və süni intellekt inkişafları.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Rəqəmsal dünyada qaydalar dəyişir. E-ticarət biznesini gücləndir."
+  },
+  {
+    "timestamp": "2026-12-28T21:39:49",
+    "event": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+    "url": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
+    "importance_score": 9,
+    "reason": "Gaming sənayesi və GTA 6 ətrafında böyük müzakirələr.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Oyun dünyası silkələnir. Yeni qadcetləri taksitlə əldə etmək vaxtıdır."
+  },
+  {
+    "timestamp": "2026-12-28T21:39:49",
+    "event": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
+    "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
+    "importance_score": 8,
+    "reason": "Gaming trendləri və qısa formatlı oyun təcrübələri.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Hər anın zövqünü çıxar. İstədiyin oyun texnologiyasını faizsiz taksitlə al."
+  },
+  {
+    "timestamp": "2026-12-28T21:39:49",
+    "event": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
+    "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
+    "importance_score": 9,
+    "reason": "İlin ən yaxşı texnologiya və aparat təminatı icmalları.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "İlin ən güclü texnologiyaları seçildi. Biznes xərclərini Bizkart ilə idarə et."
+  },
+  {
+    "timestamp": "2026-12-28T21:39:50",
+    "event": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
+    "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
+    "importance_score": 8,
+    "reason": "Gaming avadanlıqları və yeni innovativ cihazların qiymətləndirilməsi.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Yeni nəsil avadanlıqlarla oyun təcrübəsini zirvəyə qaldır."
+  },
+  {
+    "timestamp": "2026-12-28T21:39:50",
+    "event": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Qlobal texnologiya çipləri bazarı və tənzimləyici yeniliklər.",
+    "target_segment": "İdxal-ixrac, logistika və korporativ ticarət şirkətləri",
+    "bank_product": "Akkreditiv, İnkasso və Faktoring",
+    "push_message": "Qlobal təchizat zəncirində ticarət əməliyyatlarını etibarlı qoru."
   }
 ]
