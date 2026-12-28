@@ -3904,5 +3904,55 @@
     "target_segment": "İdxal-ixrac, logistika və korporativ ticarət şirkətləri",
     "bank_product": "Akkreditiv, İnkasso və Faktoring",
     "push_message": "Qlobal təchizat zəncirində ticarət əməliyyatlarını etibarlı qoru."
+  },
+  {
+    "timestamp": "2026-12-28T21:40:45",
+    "event": "Indian courts have more than 50 million pending cases - can AI help?",
+    "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Süni intellektin hüquq sistemində tətbiqi və texnologiya yenilikləri qlobal miqyasda böyük maraq doğurur.",
+    "target_segment": "Texnologiya həvəskarları və rəqəmsal xidmət istifadəçiləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Süni intellektin hüquqda kömək etdiyi bir dövrdə biznesiniz də rəqəmsal olmalıdır. E-commerce ekvayrinq həllərimizlə onlayn satışlarınızı bu gündən böyüdün."
+  },
+  {
+    "timestamp": "2026-12-28T21:40:46",
+    "event": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+    "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "importance_score": 8,
+    "reason": "Yeni il öncəsi məşhur texnoloji qadjetlərin endirimləri istehlakçılar tərəfindən yaxından izlənilir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "İlin bu vaxtı ən çox istədiyiniz texnoloji yeniliklər endirimdədir. TamKart-ın taksit imkanları ilə fürsətləri dərhal dəyərləndirin."
+  },
+  {
+    "timestamp": "2026-12-28T21:40:46",
+    "event": "Springer Nature’s websites have been offline for days after a cyberattack",
+    "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "importance_score": 7,
+    "reason": "Kiberhücumların böyük nəşriyyat şəbəkələrini iflic etməsi rəqəmsal təhlükəsizliyin vacibliyini önə çıxarır.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Rəqəmsal dünyada təhlükəsizlik hər an gündəmdədir, xüsusən də kiberhücumların artdığı bu dövrdə. Biznes xərclərinizi Bizkart ilə tam nəzarətdə saxlayın."
+  },
+  {
+    "timestamp": "2026-12-28T21:40:46",
+    "event": "Ruth Jones rules out return of Gavin and Stacey to screens",
+    "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Populyar serialın gələcəyi ilə bağlı xəbər ictimaiyyətdə və mədəniyyət sahəsində geniş müzakirə olunur.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Sevimli seriallar ekranlara qayıtmasa da, gündəlik xərclərinizdə qazanc həmişə sizinlədir. TamKart Debet ilə hər alış-verişdə keşbek qazanın."
+  },
+  {
+    "timestamp": "2026-12-28T21:40:47",
+    "event": "Globe Soccer Awards: Kriştiano Ronaldo futbol tarixinin ən yaxşısı seçilib",
+    "url": "https://az.trend.az/azerbaijan/sports/4262380.html",
+    "importance_score": 8,
+    "reason": "İdman sahəsindəki qlobal mükafatlandırma və uşaqların/azarkeşlərin maraq dairəsində olan əsas hadisədir.",
+    "target_segment": "İdman azarkeşləri və fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Futbol tarixinin ən yaxşısı seçildiyi bu gecədə idman həyəcanı zirvədədir. Gündəlik xərclərinizdə qalib olmaq üçün TamKart faydalı keşbeklərdən yararlanın."
   }
 ]
