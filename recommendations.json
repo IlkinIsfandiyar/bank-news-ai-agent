@@ -3954,5 +3954,95 @@
     "target_segment": "İdman azarkeşləri və fərdi müştərilər",
     "bank_product": "TamKart Debet və Faydalı Keşbek",
     "push_message": "Futbol tarixinin ən yaxşısı seçildiyi bu gecədə idman həyəcanı zirvədədir. Gündəlik xərclərinizdə qalib olmaq üçün TamKart faydalı keşbeklərdən yararlanın."
+  },
+  {
+    "timestamp": "2026-12-29T19:01:40",
+    "event": "England crumble to huge defeat in second Test",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "İdman sahəsində böyük rezonans doğuran komanda məğlubiyyətidir.",
+    "target_segment": "İdman azarkeşləri və fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Gərgin idman matçından sonra dincəlmək istəyirsən? Gündəlik xərclərində keşbek qazanmaq vaxtıdır!"
+  },
+  {
+    "timestamp": "2026-12-29T19:01:41",
+    "event": "Bunting sends Barney packing as Chisnall wins again",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Dart idman növü üzrə məşhur turnir nəticələri və azarkeş marağı.",
+    "target_segment": "İdman həvəskarları",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Turnir həyəcanını evdə yaşayırsan? İstədiyin elektronika və əyləncə məhsullarını 24 ayadək faizsiz taksitlə al."
+  },
+  {
+    "timestamp": "2026-12-29T19:01:41",
+    "event": "Kevin Feige Says Marvel Studios Is Working on New Tech Called the 'Canon Map'",
+    "url": "https://www.ign.com/articles/kevin-feige-says-marvel-studios-is-working-on-new-tech-called-the-canon-map",
+    "importance_score": 9,
+    "reason": "Texnologiya və süni intellekt/film dünyasının aparıcı studiyasının yeniliyidir.",
+    "target_segment": "Texnologiya həvəskarları və gənc peşəkarlar",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Yeni texnologiyalarla ayaqlaşmaq maraqlıdır? Ən son qadcetləri hissə-hissə ödənişlə əldə et."
+  },
+  {
+    "timestamp": "2026-12-29T19:01:42",
+    "event": "Sonic the Hedgehog 4 Toys Revealed: First Look at Amy, Metal Sonic, and Knuckles with a T-Rex",
+    "url": "https://www.ign.com/articles/sonic-the-hedgehog-4-movie-toys-jakks-pacific",
+    "importance_score": 8,
+    "reason": "Populyar oyun franşizası və oyuncaq bazarı üzrə böyük istehlakçı marağı.",
+    "target_segment": "Geymerlər və oyun həvəskarları",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Sevdiyin oyun personajlarını kolleksiyaya yığırsan? Gündəlik alış-verişlərdən qazandığın keşbeklərlə xərclərini azalda bilərsən."
+  },
+  {
+    "timestamp": "2026-12-29T19:01:42",
+    "event": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
+    "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
+    "importance_score": 7,
+    "reason": "Gaming və modinq icmasında geniş müzakirə olunan aktual hadisə.",
+    "target_segment": "Geymerlər və rəqəmsal xidmət istifadəçiləri",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Oyun dünyasındakı son yeniliklərdən xəbərdarsan? Yeni oyun təcrübələri üçün lazım olan avadanlığı taksitlə sifariş et."
+  },
+  {
+    "timestamp": "2026-12-29T19:01:43",
+    "event": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+    "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+    "importance_score": 9,
+    "reason": "Rəqəmsal məxfilik, istifadəçi məlumatları və süni intellektin tərəqqisi ilə bağlı qlobal xəbər.",
+    "target_segment": "Texnologiya istifadəçiləri və rəqəmsal seqment",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Məlumat təhlükəsizliyi səni də düşündürür? Rəqəmsal ödənişlərini ABB ilə tam təhlükəsiz et və keşbek qazan."
+  },
+  {
+    "timestamp": "2026-12-29T19:01:43",
+    "event": "GTA 6 just made me love Crimson Desert even more",
+    "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+    "importance_score": 8,
+    "reason": "Gaming sənayesində yüksək müzakirə olunan böyük oyun relizləri və təəssüratlar.",
+    "target_segment": "Geymerlər və texnologiyasevərlər",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Yeni oyunlar səni də heyran edir? E-ticarət platformalarında onlayn ödənişləri indi daha rahat et."
+  },
+  {
+    "timestamp": "2026-12-29T19:01:44",
+    "event": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
+    "url": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
+    "importance_score": 8,
+    "reason": "İstehlakçı texnologiyaları və premium noutbuk bazarı üzrə maraqlı icmal.",
+    "target_segment": "Texnologiya həvəskarları və peşəkarlar",
+    "bank_product": "ABB Prime",
+    "push_message": "Keyfiyyətli və premium texnologiyalara üstünlük verirsən? ABB Prime ilə fərdi bankçılığın üstünlüklərini kəşf et."
+  },
+  {
+    "timestamp": "2026-12-29T19:01:44",
+    "event": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+    "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Gələcək qadcetlər və istehlak texnologiyaları trendləri üzrə yüksək rezonanslı xəbər.",
+    "target_segment": "Gələcək texnologiyaları izləyən innovativ müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "Gələcəyin qadcetlərinə hazırlaşırsan? Gələcək xərclərin üçün indi onlayn depozit açaraq yığımlarını artırmağa başla."
   }
 ]
