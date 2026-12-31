@@ -4224,5 +4224,65 @@
     "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
     "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
     "push_message": "Rəqəmsal platformalarda təhlükəsizlik standartlarının gücləndirilməsi artıq əsas tələbə çevrilib. Müştərilərinizə etibarlı ödəniş təcrübəsi təqdim etmək üçün müasir həllərimizdən faydalanın."
+  },
+  {
+    "timestamp": "2026-12-31T18:57:05",
+    "event": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Gənc istedadın transferi futbol azarkeşləri arasında geniş maraq doğurur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Real Madrid 16 yaşlı Qabriel ilə müqavilə bağladı. Yeni ulduzların formalarını TamKart-la 24 ayadək taksitlə əldə et!"
+  },
+  {
+    "timestamp": "2026-12-31T18:57:06",
+    "event": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+    "url": "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
+    "importance_score": 8,
+    "reason": "GTA 6 və oyun icması ətrafındakı müzakirələr milyonlarla oyunçunun diqqət mərkəzindədir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "GTA 6 oyunçuları yeni interfeys yeniliyini gözləyir. Yeni oyun mövsümünə TamKart-ın taksit imkanları ilə hazırlaş!"
+  },
+  {
+    "timestamp": "2026-12-31T18:57:06",
+    "event": "What if the Emperor Actually Woke Up? We Asked 3 Warhammer 40,000 Lore Experts What That Might Look Like, and What Might Happen Next",
+    "url": "https://www.ign.com/articles/what-if-the-emperor-actually-woke-up-we-asked-3-warhammer-40000-lore-experts-what-that-might-look-like-and-what-might-happen-next",
+    "importance_score": 7,
+    "reason": "Məşhur oyun kainatının lore müzakirələri gaming və fantastika həvəskarları tərəfindən maraqla izlənilir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Imperator ozsəydi nə baş verərdi? Warhammer 40,000 ekspertləri cavab verir. Gaming yeniliklərini TamKart ilə rahatlıqla al!"
+  },
+  {
+    "timestamp": "2026-12-31T18:57:07",
+    "event": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
+    "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+    "importance_score": 8,
+    "reason": "Əməliyyat sistemləri və texnologiya bazarındakı gələcək proqnozlar İT mütəxəssislərini və istifadəçiləri maraqlandırır.",
+    "target_segment": "Pərakəndə ticarət, xidmət və onlayn satış biznesləri",
+    "bank_product": "NFC POS (Tap-to-Phone), E-commerce Ekvayrinq və Bizkart",
+    "push_message": "Windows 2027-ci ildə liderliyi qaytarmağa hazırlaşır. Texnologiya dünyasındakı sürətə rəqəmsal ekvayrinq həllərimizlə ayaq uydur!"
+  },
+  {
+    "timestamp": "2026-12-31T18:57:07",
+    "event": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
+    "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+    "importance_score": 8,
+    "reason": "İlin ən yaxşı oyun siyahıları oyun sənayesində geniş müzakirə olunur.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "İlin ən yaxşı indie oyunları bəllidir. Sevimli oyunlarını TamKart-ın partnyor şəbəkəsində faizsiz taksitlə əldə et!"
+  },
+  {
+    "timestamp": "2026-12-31T18:57:08",
+    "event": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+    "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+    "importance_score": 8,
+    "reason": "Hardware mükafatları və ən yaxşı kompüter komponentləri texnologiya həvəskarları üçün önəmlidir.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "PC Gamer Hardware Awards 2026 qalibləri açıqlandı. Arzuladığın yeni nəsil kompüter avadanlıqları üçün onlayn kredit səninlə!"
   }
 ]
