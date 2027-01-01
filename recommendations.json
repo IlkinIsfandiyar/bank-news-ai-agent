@@ -4424,5 +4424,75 @@
     "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
     "bank_product": "TamKart Kredit / Taksit Kartı",
     "push_message": "Oyun dünyasının illərdir gözlədiyi əfsanəvi layihənin çıxış tarixi nəhayət açıqlandı. Yeni oyun buraxılışlarına hazırlığı TamKart-ın taksit imkanları ilə daha sərfəli edin."
+  },
+  {
+    "timestamp": "2027-01-01T18:59:42",
+    "event": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
+    "url": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+    "importance_score": 8,
+    "reason": "Oyun və gaming sektoru geniş ictimai maraq doğurduğu üçün yüksək bal alıb.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Əvvəllər hər oyunu tək-tək gözləyirdik, indi TamKart-la istədiyini dərhal əldə et! Yeni oyun ilində kartını yenilə."
+  },
+  {
+    "timestamp": "2027-01-01T18:59:43",
+    "event": "Google raises Pixel 11 prices by up to $350",
+    "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "importance_score": 8,
+    "reason": "Texnologiya və smartfon bazarındakı qiymət dəyişikliyi istehlakçılar üçün aktualdır.",
+    "target_segment": "Şəxsi və ya təcili maliyyə ehtiyacı olan fərdi müştərilər",
+    "bank_product": "Onlayn Nağd Kredit",
+    "push_message": "Köhnə telefonla vidalaşmağın vaxtıdır: qiymətlər qalxsa da, Onlayn Nağd Kreditlə istədiyin modeli dərhal cibinə qoya bilərsən."
+  },
+  {
+    "timestamp": "2027-01-01T18:59:43",
+    "event": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "importance_score": 7,
+    "reason": "Texnologiya və məlumat təhlükəsizliyi məsələləri rəqəmsal xidmət istifadəçilərini birbaşa maraqlandırır.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Məlumatlarınızı yad gözlərdən qorumaq çətinləşib, amma TamKart Debet ilə gündəlik xərcləriniz hər zaman nəzarətinizdədir və təhlükəsizdir."
+  },
+  {
+    "timestamp": "2027-01-01T18:59:43",
+    "event": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+    "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+    "importance_score": 8,
+    "reason": "Klassik kino irsinin ictimai mülkiyyətə keçməsi mədəniyyət sahəsində böyük rezonans doğurub.",
+    "target_segment": "Yığım və əmanət edən müştərilər",
+    "bank_product": "DigiDeposit",
+    "push_message": "Köhnə klassiklər illər keçdikcə daha da dəyərlənir; necə ki sənin yığımların DigiDeposit-lə zamanla artır."
+  },
+  {
+    "timestamp": "2027-01-01T18:59:44",
+    "event": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+    "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+    "importance_score": 9,
+    "reason": "Məşhur musiqiçinin vəfatı geniş ictimaiyyət tərəfindən rəğbət və kədərlə qarşılanan böyük hadisədir.",
+    "target_segment": "Yüksək gəlirli / premium fərdi müştərilər",
+    "bank_product": "ABB Prime",
+    "push_message": "Musiqi dünyasının əfsanəsi Louie Pérez-in xatirəsini hörmətlə yad edirik; həyatın hər anını dəyərləndirmək üçün ABB Prime yanınızdadır."
+  },
+  {
+    "timestamp": "2027-01-01T18:59:44",
+    "event": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+    "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 7,
+    "reason": "Populyar televiziya şouları və əyləncə mövzuları geniş auditoriyanın diqqətini çəkir.",
+    "target_segment": "Taksit və güzəşt müddəti ilə alış-veriş edən fərdi müştərilər",
+    "bank_product": "TamKart Kredit / Taksit Kartı",
+    "push_message": "Əvvəllər şouları yalnız televizordan izləyirdik, indi isə TamKart ilə həyatın hər anında iştirakçıya çevrilə bilərsən."
+  },
+  {
+    "timestamp": "2027-01-01T18:59:44",
+    "event": "Lana Del Rey reveals release date for two new albums",
+    "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+    "importance_score": 8,
+    "reason": "Məşhur artistin yeni albom elanı musiqi sevərlər arasında böyük maraq yaradır.",
+    "target_segment": "Gündəlik xərcləyən və keşbek qazanmaq istəyən fərdi müştərilər",
+    "bank_product": "TamKart Debet və Faydalı Keşbek",
+    "push_message": "Sevdiyiniz musiqiləri dinləmək üçün köhnə pleyerləri unutun, TamKart Debet ilə hər alış-verişdən keşbek qazanın."
   }
 ]
